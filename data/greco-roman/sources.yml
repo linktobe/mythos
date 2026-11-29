@@ -202,3 +202,16 @@
   unit: 卷
   url: https://www.thelatinlibrary.com/cicero/tusc5.shtml
   note: 罗马人的哲学随笔，第五卷论「幸福能否抵消不幸」。「达摩克利斯之剑」是其中一则举例，也是这一典故今存最早的出处。
+
+- id: orphic-fragments
+  pantheon: greco-roman
+  tier: T1
+  title: 俄耳甫斯教辑语
+  original: Ὀρφικά
+  work: 俄耳甫斯教诗
+  work_original: Orphicorum Fragmenta (Kern, 1922)
+  date: 成文年代不详；今存皆为后人转引
+  lang: 古希腊语
+  unit: 号
+  url: https://archive.org/details/orphicorumfragme00orphuoft
+  note: 托名俄耳甫斯的教派诗篇，主要有《圣言》二十四卷（旧称《狂诗》）与另一种归于希耶罗尼穆斯的谱系；原书不传，现存文字全靠普罗克洛斯、大马士革、阿特那哥拉等后人引用。编号依 Kern 1922 年校勘本，通称 OF；本编所注「第 N 号」即此编号。

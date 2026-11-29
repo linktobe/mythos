@@ -1,0 +1,132 @@
+id: kronos
+pantheon: greco-roman
+entity_type: 泰坦
+name: 克洛诺斯
+name_original: "Cronus"
+aliases: [克罗诺斯, 克洛诺斯王]
+summary: 泰坦之长，阉父夺位，又被自己的儿子推翻；神谱里弑父与吞子两条线都由他起。
+role:
+  title: "被自己的儿子推翻的父亲"
+  brief: "神谱给他的篇幅几乎都用在两件事上：怎样对付父亲，怎样提防儿子。中间那段统治反倒只有一句话——黄金时代的人，那时像神一样活着。"
+identity:
+  lineage:
+    - { id: titan, note: 乌拉诺斯与盖亚最幼之子 }
+  camp:
+    - { id: titan }
+  realm:
+    - { id: tartarus, note: 在位时统领天地；战败后与泰坦同囚于此 }
+counterpart:
+  name: 萨图恩
+  name_original: Saturn
+  note: 罗马人把自己的农神萨图恩与他并合，接过去的不只是名字，还有镰刀与「黄金时代」。
+notice:
+  title: 与柯罗诺斯不是一位
+  text: 克洛诺斯（Κρόνος）与柯罗诺斯（Χρόνος，时间）字形只差一个字母，中文更是只差一个字。原典里两人分在两条线上：克洛诺斯是泰坦之王、宙斯之父；柯罗诺斯只见于俄耳甫斯教，是天地之先的「时间」。普罗克洛斯已经见人把两者混为一谈，并说那不对；近代通俗读物大多照混。
+narrative:
+  - text: 神谱列泰坦十二，克洛诺斯最幼，也最凶；说他恨自己的父亲。这个「最幼」在后来的故事里要紧——排行最小的那一个，靠一把镰刀翻到了最上面。
+    refs: [theogony]
+    at: { theogony: "132–138" }
+  - text: 乌拉诺斯把生下的子女一一藏进大地深处，不让他们见光，自己却仍与盖亚同寝。盖亚造了一把锯齿镰刀，众子皆惧，只有克洛诺斯应下，说他不敬这个作恶的父亲。
+    refs: [theogony]
+    at: { theogony: "154–182" }
+  - text: 乌拉诺斯来时被伏击，克洛诺斯割下他的生殖器抛在身后。落在地上的血生复仇女神与披甲的巨人；落进海里的那部分被泡沫裹住，生出一位女神——阿芙罗黛蒂。
+    refs: [theogony]
+    at: { theogony: "176–206" }
+  - text: 他娶雷亚，却因「将被己子所胜」的话，把生下的孩子一个个吞下：赫斯提亚、狄蜜特、赫拉、黑帝斯、波赛顿。雷亚怀宙斯时求父母设法，把襁褓裹的石头递给他；宙斯被送往克里特，在山洞里养大。
+    refs: [theogony]
+    at: { theogony: "453–491" }
+  - text: 宙斯长大后，克洛诺斯被逼吐出吞下的子女，先出来的却是那块石头。石头后来立在帕耳那索斯山下的皮托，作给凡人看的记号。
+    refs: [theogony]
+    at: { theogony: "492–506" }
+  - text: 泰坦之战打了十年，不分胜负；最后泰坦战败，被捆着投进塔尔塔罗斯，波赛顿在门上装了青铜。
+    refs: [theogony]
+    at: { theogony: "713–735" }
+  - text: 工作与时日里另有一段：黄金时代的人活在克洛诺斯治下，像神一样，无劳作之苦，也不见衰老，死时如入睡。
+    refs: [works-days]
+    at: { works-days: "109–120" }
+variants:
+  - claim: 《书库》的细节不同：盖亚给的是「金刚石镰刀」，除俄刻阿诺斯外所有泰坦都动了手；落地流血生的只是三位复仇女神（阿勒克托、提西福涅、墨该拉），没有提巨人。
+    refs: [library]
+    at: { library: "1" }
+  - claim: 《书库》还多一层：克洛诺斯得位之后，又把兄弟们捆回塔尔塔罗斯。神谱没有这一笔。
+    refs: [library]
+    at: { library: "1" }
+  - claim: 让他吐出子女的是墨提斯的药，而不只是宙斯的武力；同一段里，独眼巨人才把雷霆、隐身盔与三叉戟分给三兄弟。
+    refs: [library]
+    at: { library: "1" }
+  - claim: 「泰坦」本是乌拉诺斯骂他们的话，指他们「使劲」行了那件可怕的事；克洛诺斯也在这句贬语里。
+    refs: [theogony]
+    at: { theogony: "207–210" }
+  - claim: 与柯罗诺斯的混淆不自今日始：普罗克洛斯见过有人把克洛诺斯直接当成万物的第一因，他说这不对——俄耳甫斯是把第一因称作柯罗诺斯，两者只是名字相近。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "68" }
+relations:
+  - { target: titans, kind: 从属, detail: 泰坦之长，最幼而最凶的一个, refs: [theogony] }
+  - { target: titanomachy, kind: 敌对, detail: 战败的一方, refs: [theogony] }
+  - { target: tartarus, kind: 从属, detail: 战败后与泰坦同囚于此, refs: [theogony] }
+  - { target: primordials, kind: 亲缘, detail: 乌拉诺斯与盖亚所生，父母都属这一批, refs: [theogony] }
+  - { target: aphrodite, kind: 亲缘, detail: 一说为他阉父时落海的精血与泡沫所生, refs: [theogony] }
+kinship:
+  - relation: 父
+    name: 乌拉诺斯
+    name_original: "Uranus"
+    note: 天空。把子女藏进大地深处，后被克洛诺斯割去生殖器、赶下王位。
+    refs: [theogony]
+  - relation: 母
+    name: 盖亚
+    name_original: "Gaia"
+    note: 大地。造镰刀、设埋伏的是她；后来又把宙斯从克洛诺斯口边救了下来。
+    refs: [theogony]
+  - relation: 妻
+    name: 雷亚
+    name_original: "Rhea"
+    note: 同胞姊妹。以襁褓裹石换下宙斯，把他藏在克里特。
+    refs: [theogony]
+  - relation: 子
+    name: 黑帝斯
+    name_original: "Hades"
+    target: hades
+    note: 最先被吞下的儿子之一，后拈阄得冥界。
+    refs: [theogony]
+  - relation: 子
+    name: 波赛顿
+    name_original: "Poseidon"
+    target: poseidon
+    note: 同被吞下，后拈阄得海。
+    refs: [theogony]
+  - relation: 子
+    name: 宙斯
+    name_original: "Zeus"
+    target: zeus
+    note: 最小的儿子。以石头换出，长大后逼他吐出兄姐，推翻了他。
+    refs: [theogony]
+  - relation: 女
+    name: 赫斯提亚
+    name_original: "Hestia"
+    target: hestia
+    note: 长女，第一个被吞下的孩子。
+    refs: [theogony]
+  - relation: 女
+    name: 狄蜜特
+    name_original: "Demeter"
+    target: demeter
+    note: 同被吞下，后为谷物之女神。
+    refs: [theogony]
+  - relation: 女
+    name: 赫拉
+    name_original: "Hera"
+    target: hera
+    note: 同被吞下，后为宙斯之妻。
+    refs: [theogony]
+legacy:
+  - 罗马人把他与萨图恩并合：镰刀、黄金时代、萨图恩节与土星都接了过来；英语的 Saturday 也挂在萨图恩名下。
+  - 近代通俗读物几乎都把他与柯罗诺斯（时间）当成一位，「时间老人持镰刀」的形象便是两者混成之后的样子。
+adaptations:
+  - work: "《哈迪斯 II》（Supergiant Games，2025）"
+    refs: [hades-game-2]
+    kind: 游戏
+    portrayal: "冥界路线的最终对手：占了哈迪斯之家，自号时间泰坦，权能全在「时」上——暂停、倒流、沙漏，都要在这一场里躲过去。"
+    divergences:
+      - "原典的克洛诺斯没有任何时间权能；游戏把柯罗诺斯的名字与「时」这层并了进来，两个形象在通俗读物里早已混成一个。"
+      - "原典里他被捆着关进塔尔塔罗斯；游戏让他在主角的时代破狱而出，反倒占了冥界。"
+      - "原典只写到宙斯逼他吐出子女；游戏把结局改成被墨利诺厄击败，最后以一道咒法拦住他重新成形。"

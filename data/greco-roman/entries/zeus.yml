@@ -61,7 +61,8 @@ relations:
 kinship:
   - relation: 父
     name: 克洛诺斯
-    name_original: "Κρόνος"
+    name_original: "Cronus"
+    target: kronos
     note: 泰坦之长。吞下子女，后被宙斯逼吐，战败后囚于塔尔塔罗斯。
     refs: [theogony]
   - relation: 母

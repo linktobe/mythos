@@ -1,0 +1,61 @@
+id: chronos
+pantheon: greco-roman
+entity_type: 神祇
+name: 柯罗诺斯
+name_original: "Chronos"
+aliases: [克罗诺斯, 时间之神]
+summary: 俄耳甫斯教谱系里的「时间」本身；不是泰坦，也不是宙斯的父亲。
+role:
+  title: "天地之先的那一位"
+  brief: "赫西俄德讲创世，从卡俄斯讲起；俄耳甫斯教的诗另有一个开头：最先的是不老的柯罗诺斯。他不是哪一族的王，就是「时间」这个词被拟成了神。"
+identity:
+  lineage:
+    - { id: primordial, note: 俄耳甫斯教的第一因 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: beyond, note: 原典不给他居所；他生在天与地之前 }
+notice:
+  title: 两个克洛诺斯
+  text: 柯罗诺斯（Χρόνος）与克洛诺斯（Κρόνος，泰坦之王）名字几乎一样，中文更只差一个字。本编按原典分开：柯罗诺斯只在俄耳甫斯教与引用它的哲学著作里出现，是天地之先的「时」；克洛诺斯另有一条家谱与故事。古代已有人把两者当作一位，普罗克洛斯反对；近代通俗读物则大多合并。
+narrative:
+  - text: 俄耳甫斯教的《狂诗》另起了一个开头：代替「一」的是柯罗诺斯，代替「二」的是埃忒耳与卡俄斯，再往下才数到蛋。新柏拉图派的大马士革在《论第一原理》里把这一套完整抄了下来。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "60" }
+  - text: 归在希耶罗尼穆斯名下的另一种谱系从水与土讲起：这两者之外，生出第三原理——一条生着牛头与狮头、肩上有翅、中间一张神面的蛇，名为「不老的柯罗诺斯」，又与赫拉克勒斯同名；「必然」与他同在。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "54" }
+  - text: 这条蛇样的时间生下三样东西：湿润的埃忒耳、无边的卡俄斯、幽暗的厄瑞玻斯。普罗克洛斯引的诗句更简洁：「不老的柯罗诺斯，谋虑不朽，生了埃忒耳与巨大的裂隙。」
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "54、66" }
+  - text: 再往后是那只银蛋。达马斯基乌斯引的诗说：「伟大的柯罗诺斯在神圣的埃忒耳里造了一只银蛋」；蛋裂开，出来的是法涅斯，俄耳甫斯教里第一个可见的神。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "70" }
+  - text: 他的名字就是「时间」这个普通词。普罗克洛斯替俄耳甫斯把话说清：有人把克洛诺斯当成万物的第一因，那是错的；俄耳甫斯把第一因称作柯罗诺斯，与克洛诺斯只是「几乎同名」。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "68" }
+variants:
+  - claim: 赫西俄德的谱系里没有他：神谱最先的是卡俄斯，其次盖亚、塔尔塔罗斯、厄洛斯。俄耳甫斯教另起了一个开头，两套创世叙述并不相合。
+    refs: [theogony]
+    at: { theogony: "116–125" }
+  - claim: 现存两系俄耳甫斯谱系的开头并不一致：一系以柯罗诺斯为唯一的起点，另一系先立水与土，柯罗诺斯是「从这两者生出」的第三原理。同一教派，不止一种说法。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "54、60" }
+  - claim: 「不老的柯罗诺斯」还与赫拉克勒斯同名——不是那位大力士，而是同一条蛇的另一个名字。这一层后世几乎不再提起。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "54" }
+relations:
+  - { target: erebus, kind: 亲缘, detail: 俄耳甫斯教谱系里「幽暗」由他所生, refs: [orphic-fragments] }
+  - { target: primordials, kind: 从属, detail: 本编把俄耳甫斯教的第一因归入这一批, refs: [orphic-fragments] }
+legacy:
+  - 近代的「时间老人」是两个形象叠出来的：镰刀来自萨图恩（克洛诺斯），「时间」这一层来自柯罗诺斯。
+  - 英语的 chrono-（chronology、chronometer）直接来于 χρόνος；这一层是词，不是神话。
+adaptations:
+  - work: "《哈迪斯 II》（Supergiant Games，2025）"
+    refs: [hades-game-2]
+    kind: 游戏
+    portrayal: "游戏里的最终对手写作「克洛诺斯」，借的却是这边的名字与「时」的权能：暂停、倒流、沙漏。"
+    divergences:
+      - "俄耳甫斯教的柯罗诺斯是天地之先的第一因，没有王位，也没有子女；游戏让他做宙斯之父、坐冥界王座，那副家谱是克洛诺斯的。"
+      - "原典里他从不与人交手；游戏把他做成要打两个阶段的最终对手。"
+      - "原典的他是「尺度」，不是敌手；游戏把「时间」写成可以被击败、也可以被一道咒法挡住的东西。"

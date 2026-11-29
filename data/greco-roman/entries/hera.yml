@@ -56,7 +56,8 @@ relations:
 kinship:
   - relation: 父
     name: 克洛诺斯
-    name_original: "Κρόνος"
+    name_original: "Cronus"
+    target: kronos
     refs: [theogony]
   - relation: 母
     name: 雷亚

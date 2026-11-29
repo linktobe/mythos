@@ -46,12 +46,12 @@ relations:
 kinship:
   - relation: 母
     name: 勒托
-    name_original: "Λητώ"
+    name_original: "Leto"
     note: 与阿波罗同母。分娩之地得洛斯因此成为她的圣地之一。
     refs: [homeric-hymns]
 weapons:
   - name: 金弓
-    name_original: "τόξον"
+    name_original: "Bow"
     note: 与阿波罗同源的远射之弓。她的箭多用于猎杀，也用于处死冒犯者。
     refs: [iliad]
     at: { iliad: "21" }

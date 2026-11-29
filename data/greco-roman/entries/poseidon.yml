@@ -57,16 +57,16 @@ kinship:
     refs: [theogony]
   - relation: 母
     name: 雷亚
-    name_original: "Ῥέα"
+    name_original: "Rhea"
     refs: [theogony]
   - relation: 子
     name: 波利菲莫斯
-    name_original: "Πολύφημος"
+    name_original: "Polyphemus"
     note: 独眼巨人。被奥德修斯灌醉后刺瞎，向父亲求罚，波赛顿应其所请。
     refs: [odyssey]
   - relation: 子
     name: 崔顿
-    name_original: "Τρίτων"
+    name_original: "Triton"
     note: 与安菲屈蒂所生，随父居于海底。
     refs: [theogony]
 

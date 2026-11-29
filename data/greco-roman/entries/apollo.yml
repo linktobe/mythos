@@ -53,17 +53,17 @@ relations:
 kinship:
   - relation: 母
     name: 勒托
-    name_original: "Λητώ"
+    name_original: "Leto"
     note: 泰坦科俄斯之女。被赫拉追赶，无处生产，最后在得洛斯生下双生姐弟。
     refs: [homeric-hymns]
   - relation: 子
     name: 阿斯克勒庇俄斯
-    name_original: "Ἀσκληπιός"
+    name_original: "Asclepius"
     note: 医神，从喀戎学得医术，能起死回生；因复活死者被宙斯以雷霆击死。
     refs: [library]
 weapons:
   - name: 银弓
-    name_original: "τόξον"
+    name_original: "Bow"
     note: 远射的神弓，箭无虚发且不带血——中箭者先染疫，再死。
     refs: [iliad]
     at: { iliad: "1" }

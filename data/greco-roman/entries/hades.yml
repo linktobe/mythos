@@ -57,11 +57,11 @@ kinship:
     refs: [theogony]
   - relation: 母
     name: 雷亚
-    name_original: "Ῥέα"
+    name_original: "Rhea"
     refs: [theogony]
 weapons:
   - name: 隐身盔
-    name_original: "κυνέη Ἅιδου"
+    name_original: "Cap of Hades"
     note: 独眼巨人所造，与宙斯的雷霆、波赛顿的三叉戟同时出炉。原典里它常被别人借去用：伊利亚特里雅典娜戴上它，为的是不让阿瑞斯看见自己。
     refs: [library, iliad]
     at: { library: "1", iliad: "5" }

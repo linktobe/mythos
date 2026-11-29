@@ -55,16 +55,16 @@ kinship:
     refs: [theogony]
   - relation: 母
     name: 雷亚
-    name_original: "Ῥέα"
+    name_original: "Rhea"
     refs: [theogony]
   - relation: 女
     name: 波瑟芬妮
-    name_original: "Περσεφόνη"
+    name_original: "Persephone"
     note: 被黑帝斯劫走，成为冥后。每年有一部分时间回到母亲身边，是季节的由来。
     refs: [homeric-hymns]
   - relation: 子
     name: 普路托斯
-    name_original: "Πλοῦτος"
+    name_original: "Plutus"
     note: 与伊阿西翁所生，司财富。谷物丰而财富至，故归于她名下。
     refs: [theogony]
 legacy:

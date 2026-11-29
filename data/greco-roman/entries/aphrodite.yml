@@ -50,17 +50,17 @@ relations:
 kinship:
   - relation: 子
     name: 埃涅阿斯
-    name_original: "Αἰνείας"
+    name_original: "Aeneas"
     note: 与安喀塞斯所生。特洛伊城破后携父出逃，罗马人奉其为始祖。
     refs: [homeric-hymns]
   - relation: 母
     name: 狄俄涅
-    name_original: "Διώνη"
+    name_original: "Dione"
     note: 泰坦之女。仅《伊利亚特》一派以她为阿芙罗黛蒂之母。
     refs: [iliad]
 weapons:
   - name: 腰带
-    name_original: "κεστός"
+    name_original: "Cestus"
     note: 绣花的腰带，其中藏着她全部的魅力与诱惑，能夺去明白人的心智。赫拉曾借它去骗宙斯。
     refs: [iliad]
     at: { iliad: "14" }

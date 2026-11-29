@@ -60,16 +60,16 @@ kinship:
     refs: [theogony]
   - relation: 母
     name: 雷亚
-    name_original: "Ῥέα"
+    name_original: "Rhea"
     refs: [theogony]
   - relation: 女
     name: 赫柏
-    name_original: "Ἥβη"
+    name_original: "Hebe"
     note: 青春女神，在山上为众神斟酒；后嫁赫拉克勒斯。
     refs: [theogony]
   - relation: 女
     name: 厄勒梯亚
-    name_original: "Εἰλείθυια"
+    name_original: "Eileithyia"
     note: 生育女神。赫拉曾命她阻延阿尔克墨涅的分娩。
     refs: [theogony, iliad]
 

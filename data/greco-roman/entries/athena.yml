@@ -53,12 +53,12 @@ relations:
 kinship:
   - relation: 母
     name: 墨提斯
-    name_original: "Μῆτις"
+    name_original: "Metis"
     note: 智慧女神。被宙斯吞下，雅典娜因此从父而生，不经过母腹。
     refs: [theogony]
 weapons:
   - name: 埃癸斯
-    name_original: "αἰγίς"
+    name_original: "Aegis"
     note: 胸甲或披风，饰以戈尔贡之首，抖动即生恐慌；宙斯亦用，雅典娜用得更多。
     refs: [iliad]
     at: { iliad: "5" }

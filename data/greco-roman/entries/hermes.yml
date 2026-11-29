@@ -47,17 +47,17 @@ relations:
 kinship:
   - relation: 母
     name: 迈亚
-    name_original: "Μαῖα"
+    name_original: "Maia"
     note: 阿特拉斯之女，普勒阿得斯七姊妹之一。在库勒涅山洞中独自生下他。
     refs: [homeric-hymns]
   - relation: 子
     name: 奥托吕科斯
-    name_original: "Αὐτόλυκος"
+    name_original: "Autolycus"
     note: 技艺高超的盗贼，奥德修斯的外祖父。偷技隔代传了下去。
     refs: [odyssey]
 weapons:
   - name: 双蛇杖
-    name_original: "κηρύκειον"
+    name_original: "Caduceus"
     note: 传令与引魂的凭信，杖上盘着两条蛇。阿波罗赠此物，以换他的竖琴。
     refs: [homeric-hymns]
     at: { homeric-hymns: "4" }

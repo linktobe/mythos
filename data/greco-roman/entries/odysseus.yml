@@ -53,12 +53,12 @@ relations:
 kinship:
   - relation: 父
     name: 拉厄耳忒斯
-    name_original: "Λαέρτης"
+    name_original: "Laertes"
     note: 伊塔卡老王。儿子归来时他正在果园里劳作，认亲靠的是儿时的暗号与腿上的伤疤。
     refs: [odyssey]
   - relation: 母
     name: 安提克勒亚
-    name_original: "Ἀντίκλεια"
+    name_original: "Anticlea"
     note: 奥托吕科斯之女。因思念儿子而死；奥德修斯在冥界见到她的魂灵，三次伸手都抱不住。
     refs: [odyssey]
   - relation: 妻
@@ -68,7 +68,7 @@ kinship:
     refs: [odyssey]
   - relation: 子
     name: 忒勒马科斯
-    name_original: "Τηλέμαχος"
+    name_original: "Telemachus"
     note: 父亲出征时还是婴儿。成年后出海寻父，归来与父亲一同清剿求婚者。
     refs: [odyssey]
 legacy:

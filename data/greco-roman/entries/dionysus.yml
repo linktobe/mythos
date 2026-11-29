@@ -44,12 +44,12 @@ relations:
 kinship:
   - relation: 母
     name: 塞墨勒
-    name_original: "Σεμέλη"
+    name_original: "Semele"
     note: 忒拜王卡德摩斯之女。被宙斯的雷霆烧死，狄奥尼索斯因此有「两次出生」之称。
     refs: [theogony, library]
   - relation: 妻
     name: 阿里阿德涅
-    name_original: "Ἀριάδνη"
+    name_original: "Ariadne"
     note: 克里特王弥诺斯之女，被忒修斯遗在纳克索斯，后嫁狄奥尼索斯并得不死。
     refs: [theogony]
 legacy:

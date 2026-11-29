@@ -48,12 +48,12 @@ relations:
 kinship:
   - relation: 子
     name: 福波斯
-    name_original: "Φόβος"
+    name_original: "Phobos"
     note: 惊惧之神，随父出战。
     refs: [theogony]
   - relation: 子
     name: 得摩斯
-    name_original: "Δεῖμος"
+    name_original: "Deimos"
     note: 恐慌之神，与福波斯同出。
     refs: [theogony]
 legacy:

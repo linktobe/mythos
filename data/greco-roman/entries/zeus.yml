@@ -66,27 +66,27 @@ kinship:
     refs: [theogony]
   - relation: 母
     name: 雷亚
-    name_original: "Ῥέα"
+    name_original: "Rhea"
     note: 泰坦女神。以石头换下宙斯，把他藏在克里特。
     refs: [theogony]
   - relation: 兄
     name: 黑帝斯
-    name_original: "Ἅιδης"
+    name_original: "Hades"
     note: 同被吞下，拈阄得冥界。不住奥林帕斯山，也不参与山上议事。
     refs: [theogony, iliad]
   - relation: 女
     name: 波瑟芬妮
-    name_original: "Περσεφόνη"
+    name_original: "Persephone"
     note: 与狄蜜特所生。被黑帝斯劫走，成为冥后。
     refs: [theogony, homeric-hymns]
   - relation: 女
     name: 赫柏
-    name_original: "Ἥβη"
+    name_original: "Hebe"
     note: 与赫拉所生，青春女神，在山上为众神斟酒。
     refs: [theogony]
 weapons:
   - name: 雷霆
-    name_original: "κεραυνός"
+    name_original: "Thunderbolt"
     note: 神谱写他在泰坦之战中掷出雷霆、闪电与霹雳，把对手的阵线烧穿；雷霆既是兵器，也是他裁决的凭据。
     refs: [theogony]
     at: { theogony: "687–712" }

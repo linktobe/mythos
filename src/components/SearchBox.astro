@@ -1,0 +1,159 @@
+---
+/**
+ * 站内搜索框：首页用来搜全站，各体系首页用来只搜本体系。
+ *
+ * 索引 /search-index.json 由 scripts/build-data.mjs 生成，首屏不加载，
+ * 聚焦或第一次输入时才取；一个页面只放一个，所以 id 写死。
+ */
+interface Props {
+  /** 只搜这一套体系（体系 id）；不传＝搜全站 */
+  scope?: string;
+  label: string;
+  placeholder: string;
+  /** 窄屏换用的短提示；不给就沿用 placeholder（长提示在手机上会被截断） */
+  placeholderShort?: string;
+  emptyText?: string;
+}
+
+const { scope, label, placeholder, placeholderShort, emptyText = '没有匹配的词条。' } = Astro.props;
+---
+
+<section
+  class="search-block"
+  aria-label={label}
+  data-scope={scope}
+  data-meta={scope ? 'type' : 'pantheon'}
+>
+  <label class="search-label" for="q">{label}</label>
+  <div class="search-box">
+    <input
+      id="q"
+      type="search"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder={placeholder}
+      data-short={placeholderShort}
+      aria-keyshortcuts="/"
+    />
+    <kbd class="search-hint" aria-hidden="true">/</kbd>
+  </div>
+  <ul class="search-results" id="results" aria-live="polite" aria-label="搜索结果"></ul>
+  <p class="search-empty" id="search-empty" hidden>{emptyText}</p>
+</section>
+
+<script>
+  type Hit = {
+    id: string;
+    pantheon: string;
+    pantheon_zh: string;
+    name: string;
+    name_original?: string;
+    aliases?: string[];
+    entity_type?: string;
+    url: string;
+  };
+
+  // 索引只取一次，全页共用
+  let index: Hit[] | null = null;
+  let loading: Promise<Hit[]> | null = null;
+  const load = (): Promise<Hit[]> => {
+    if (!loading) {
+      loading = fetch('/search-index.json')
+        .then((r) => r.json() as Promise<Hit[]>)
+        .then((data) => (index = data))
+        .catch(() => (index = []));
+    }
+    return loading;
+  };
+
+  const blocks = Array.from(document.querySelectorAll<HTMLElement>('.search-block'));
+
+  for (const block of blocks) {
+    const input = block.querySelector<HTMLInputElement>('input[type="search"]');
+    const list = block.querySelector<HTMLUListElement>('.search-results');
+    const empty = block.querySelector<HTMLElement>('.search-empty');
+    if (!input || !list || !empty) continue;
+
+    const scope = block.dataset.scope ?? '';
+    const withPantheon = block.dataset.meta === 'pantheon';
+
+    // 手机上把长提示换成短的，免得输入框里只露半句话
+    const short = input.dataset.short;
+    if (short) {
+      const full = input.placeholder;
+      const mq = window.matchMedia('(max-width: 560px)');
+      const sync = () => {
+        input.placeholder = mq.matches ? short : full;
+      };
+      sync();
+      mq.addEventListener('change', sync);
+    }
+
+    const render = (hits: Hit[]) => {
+      list.textContent = '';
+      empty.hidden = hits.length > 0;
+      for (const h of hits) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = h.url;
+        a.className = 'search-hit';
+        a.textContent = h.name;
+        const meta = document.createElement('span');
+        meta.className = 'search-meta';
+        meta.textContent = [h.name_original, h.entity_type, withPantheon ? h.pantheon_zh : null]
+          .filter(Boolean)
+          .join(' · ');
+        a.append(meta);
+        li.append(a);
+        list.append(li);
+      }
+    };
+
+    const search = async (q: string) => {
+      const term = q.trim().toLowerCase();
+      if (!term) {
+        render([]);
+        empty.hidden = true;
+        return;
+      }
+      const all = index ?? (await load());
+      const hits = all
+        .filter((h) => {
+          if (scope && h.pantheon !== scope) return false;
+          return [h.name, h.name_original, ...(h.aliases ?? [])]
+            .join(' ')
+            .toLowerCase()
+            .includes(term);
+        })
+        .slice(0, 12);
+      render(hits);
+    };
+
+    input.addEventListener('input', () => void search(input.value));
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const first = list.querySelector<HTMLAnchorElement>('a');
+        if (first) window.location.href = first.href;
+      } else if (e.key === 'Escape') {
+        input.value = '';
+        render([]);
+        empty.hidden = true;
+        input.blur();
+      }
+    });
+  }
+
+  // “/” 跳到本页搜索框；正在输入时不抢键
+  const first = blocks[0]?.querySelector<HTMLInputElement>('input[type="search"]');
+  if (first) {
+    document.addEventListener('keydown', (e) => {
+      const el = document.activeElement as HTMLElement | null;
+      const typing =
+        !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.isContentEditable);
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        first.focus();
+      }
+    });
+  }
+</script>

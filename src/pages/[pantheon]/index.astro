@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import EntryGrid from '../../components/EntryGrid.astro';
+import SearchBox from '../../components/SearchBox.astro';
 import { livePantheons, getSystem, sectionHref } from '../../lib/content';
 
 export function getStaticPaths() {
@@ -27,6 +28,10 @@ const people = entries
     const ib = leadOrder.indexOf(b.id);
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
   });
+
+// 搜索框示例取关系图中心：地道的本体系名字，换了体系也不用改文案
+const center = entries.find((e: any) => e.id === system.pantheon.graph_center);
+const example = center ? `${center.name} / ${center.name_original}` : null;
 ---
 
 <Base
@@ -45,6 +50,14 @@ const people = entries
         <span>{system.counts.sources} 种典籍</span>
       </div>
     </header>
+
+    <SearchBox
+      scope={p.id}
+      label={`搜索${p.zh}`}
+      placeholder={example ? `输入中文名、原文名或别名，如 ${example}` : '输入中文名、原文名或别名'}
+      placeholderShort="输入中文名、原文名或别名"
+      emptyText="本体系没有匹配的词条。"
+    />
 
     <nav class="sections" aria-label="分类">
       {

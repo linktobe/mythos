@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import SearchBox from '../components/SearchBox.astro';
 import { pantheons, totals, livePantheons, systems, entryHref } from '../lib/content';
 
 // 速览：各体系各取几条，凑够 8 条（体系多了就轮着来，不让一套占满）
@@ -35,15 +36,11 @@ for (const p of livePantheons) {
       </p>
     </header>
 
-    <section class="search-block" aria-label="全站搜索">
-      <label class="search-label" for="q">搜索全部体系</label>
-      <div class="search-box">
-        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="输入中文名、原文名或别名，如 奥丁 / Óðinn / 天照" />
-        <kbd class="search-hint">/</kbd>
-      </div>
-      <ul class="search-results" id="results" role="listbox" aria-label="搜索结果"></ul>
-      <p class="search-empty" id="search-empty" hidden>没有匹配的词条。</p>
-    </section>
+    <SearchBox
+      label="搜索全部体系"
+      placeholder="输入中文名、原文名或别名，如 奥丁 / Odin / 天照"
+      placeholderShort="输入中文名、原文名或别名"
+    />
 
     <h2>各体系</h2>
     <nav class="sections pantheons" aria-label="神话体系">
@@ -77,72 +74,4 @@ for (const p of livePantheons) {
       }
     </section>
   </div>
-
-  <script>
-    // 全站搜索：首屏不加载索引，聚焦后才取，避免每页都背一份 JSON
-    const input = document.getElementById('q');
-    const list = document.getElementById('results');
-    const empty = document.getElementById('search-empty');
-    let index = null;
-    let loading = null;
-
-    const load = () => {
-      if (!loading) {
-        loading = fetch('/search-index.json')
-          .then((r) => r.json())
-          .then((data) => (index = data))
-          .catch(() => (index = []));
-      }
-      return loading;
-    };
-
-    const render = (hits) => {
-      list.textContent = '';
-      empty.hidden = hits.length > 0;
-      for (const h of hits) {
-        const li = document.createElement('li');
-        const a = document.createElement('a');
-        a.href = h.url;
-        a.className = 'search-hit';
-        a.textContent = h.name;
-        const meta = document.createElement('span');
-        meta.className = 'search-meta';
-        meta.textContent = [h.name_original, h.entity_type, h.pantheon_zh].filter(Boolean).join(' · ');
-        a.append(meta);
-        li.append(a);
-        list.append(li);
-      }
-    };
-
-    const search = async (q) => {
-      const term = q.trim().toLowerCase();
-      if (!term) {
-        render([]);
-        empty.hidden = true;
-        return;
-      }
-      await load();
-      const hits = index
-        .filter((h) => {
-          const hay = [h.name, h.name_original, ...(h.aliases || [])].join(' ').toLowerCase();
-          return hay.includes(term);
-        })
-        .slice(0, 12);
-      render(hits);
-    };
-
-    input?.addEventListener('input', (e) => search((e.target as HTMLInputElement).value));
-    input?.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
-        const first = list.querySelector('a');
-        if (first) window.location.href = first.href;
-      }
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== input) {
-        e.preventDefault();
-        input?.focus();
-      }
-    });
-  </script>
 </Base>

@@ -4,10 +4,10 @@ entity_type: 群体
 name: 海洋众神
 name_original: "Sea Gods"
 aliases: [海洋诸神, 海神们]
-summary: 管海的一批：原初的蓬托斯、环地的俄刻阿诺斯、奥林帕斯分治后的波赛顿，还有涅柔斯与五十位海仙女。
+summary: 三套水：原初的海蓬托斯、环地的大河俄刻阿诺斯、拈阄得海的波赛顿；此外是涅柔斯一家、特里同与普罗透斯这些「海上老人」。原典没有这个统称。
 role:
-  title: "三套水的家谱"
-  brief: "「海神」不是一位，也不是一套：神谱里有原初的海、环地的河，还有拈阄分到海域的那位奥林帕斯神。"
+  title: "三套水"
+  brief: "原初的海、环地的河、拈阄分到的海域——三个层次，不是同一个位置上的三种异说。"
 identity:
   lineage:
     - { id: primordial, note: 蓬托斯一系 }
@@ -18,27 +18,103 @@ identity:
   realm:
     - { id: sea }
 narrative:
-  - text: 神谱从蓬托斯讲起：盖亚独自生下荒芜的海，蓬托斯又与她生下涅柔斯、陶玛斯、福耳库斯、刻托与欧律比亚。
+  - text: 神谱从蓬托斯讲起：盖亚独自生下荒芜的海，蓬托斯又与她生下涅柔斯、陶玛斯、福耳库斯、刻托与欧律比亚。涅柔斯是长子，真实而不说谎，人称「海上老人」，因为他不忘公义、心思温厚。
     refs: [theogony]
     at: { theogony: "131–132, 233–239" }
-  - text: 涅柔斯与多里斯生下五十位海仙女；俄刻阿诺斯与忒堤斯另生三千河神与大洋神女——海与环地的水，在神谱里是并行的两套。
-    refs: [theogony]
-    at: { theogony: "240–264, 337–370" }
-  - text: 波赛顿拈阄分得海域，与安菲特里忒生下特里同；他是奥林帕斯十二神之一，发怒时海会翻，荷马写他在特洛伊战争里站在阿开亚一边。
+  - text: 涅柔斯与多里斯生五十位海仙女，神谱把名字一路排到涅墨耳忒斯：忒提斯、安菲特里忒、伽拉忒亚、普萨玛忒、帕诺珀娅都在其中。荷马写忒提斯为儿子招来众姐妹，一同在海边哭。
     refs: [theogony, iliad]
-    at: { theogony: "881–885, 930–933", iliad: "13–14" }
-  - text: 海上另有会变形的老神普罗透斯：墨涅拉俄斯在法罗斯岛按住他，才问出归途；这一类海神不在奥林帕斯的席位上。
-    refs: [odyssey]
-    at: { odyssey: "4" }
-variants:
-  - claim: 「海洋众神」不是原典的类目。蓬托斯是原初的海，俄刻阿诺斯是环绕大地的水，波赛顿是分治后的海域——三者层次不同，不是一个位置上的三种异说。
+    at: { theogony: "240–264", iliad: "18" }
+  - text: 环地的水是另一套：俄刻阿诺斯与忒堤斯生三千河神与三千大洋神女——河神里有阿刻罗俄斯、尼罗河、斯卡曼德罗斯，大洋神女以斯堤克斯居首。俄刻阿诺斯是绕地的大河，不是海，也不归波赛顿管。
     refs: [theogony]
-    at: { theogony: "131–138, 337–370, 881–885" }
+    at: { theogony: "337–370" }
+  - text: 海神谱系的另一半是危险：福耳库斯与刻托生格赖埃与戈耳工，陶玛斯与厄勒克特拉生伊里斯与哈耳庇厄，塞壬在海上以歌声诱人，斯库拉从岩洞里一次叼走六个活人，卡律布狄斯一日三回把海水吞下去。他们同属海生的谱系，却不算「海神」。
+    refs: [theogony, odyssey]
+    at: { theogony: "265–336", odyssey: "12" }
+  - text: 波赛顿是分治之后的那位：三兄弟拈阄，他得灰海，与涅柔斯之女安菲特里忒生特里同。荷马写他在特洛伊战争中站阿开亚一边，发怒时海会翻。
+    refs: [iliad, theogony]
+    at: { iliad: "13–15", theogony: "930–933" }
+  - text: 海上另有几位会变形的老神：普罗透斯在法罗斯岛为波赛顿牧海豹，能变水、变火、变兽，墨涅拉俄斯按住他才问出归途；琉科忒亚从浪里出来，把腰带借给快要淹死的奥德修斯。
+    refs: [odyssey]
+    at: { odyssey: "4, 5" }
+  - text: 但「海洋众神」不是原典的类目。蓬托斯、俄刻阿诺斯、波赛顿分属三个生成层次；本编按所辖之境归成一群，凡只见于后世的名字不收。
+    refs: [theogony, iliad]
+    at: { theogony: "131–138, 337–370", iliad: "15" }
+variants:
+  - claim: 「海洋众神」不是原典的类目：蓬托斯是原初的海，俄刻阿诺斯是环地的水，波赛顿是拈阄分到的海域——三者层次不同，不是一个位置上的三种异说。
+    refs: [theogony, iliad]
+    at: { theogony: "131–138, 337–370", iliad: "15" }
+  - claim: 海仙女的数目也不定：神谱写五十位，荷马在《伊利亚特》里点了三十三个名字，两份名单并不全同。
+    refs: [theogony, iliad]
+    at: { theogony: "240–264", iliad: "18" }
 relations:
-  - { target: poseidon, kind: 从属, detail: 得海，奥林帕斯一方, refs: [theogony] }
-  - { target: aphrodite, kind: 从属, detail: 生自海沫，非海神而列于此, refs: [theogony] }
-  - { target: achelous, kind: 从属, detail: 河神，俄刻阿诺斯与忒堤斯之子, refs: [theogony] }
-  - { target: styx, kind: 从属, detail: 俄刻阿诺斯之女，冥界之水, refs: [theogony] }
-  - { target: sirens, kind: 从属, detail: 居海上，以歌声诱人, refs: [odyssey] }
+  - { target: poseidon, kind: 从属, detail: 拈阄得海，奥林帕斯一方, refs: [iliad] }
+  - { target: achelous, kind: 从属, detail: 河神一支，俄刻阿诺斯与忒堤斯之子, refs: [theogony] }
+  - { target: styx, kind: 从属, detail: 大洋神女之长，众神誓水, refs: [theogony] }
+  - { target: sirens, kind: 从属, detail: 海上以歌声诱人, refs: [odyssey] }
+profiles:
+  - name: 蓬托斯
+    name_original: Pontus
+    story: 盖亚独自生下的荒芜的海；与盖亚再生涅柔斯、陶玛斯、福耳库斯、刻托与欧律比亚。
+    refs: [theogony]
+  - name: 涅柔斯
+    name_original: Nereus
+    story: 蓬托斯长子，真实而不说谎，人称「海上老人」；与多里斯生下五十位海仙女。
+    refs: [theogony]
+  - name: 多里斯
+    name_original: Doris
+    story: 俄刻阿诺斯之女，涅柔斯之妻，五十位海仙女的母亲；神谱只给了这一句家谱。
+    refs: [theogony]
+  - name: 陶玛斯
+    name_original: Thaumas
+    story: 蓬托斯之子，与厄勒克特拉生伊里斯与哈耳庇厄；名字与「奇观」同源，神谱未多写他。
+    refs: [theogony]
+  - name: 福耳库斯
+    name_original: Phorcys
+    story: 蓬托斯之子，深海的老神；与刻托生格赖埃与戈耳工，以及看守金苹果的蛇。
+    refs: [theogony]
+  - name: 刻托
+    name_original: Ceto
+    story: 蓬托斯之女，海怪之母；格赖埃、戈耳工与看守金苹果的拉冬都由她生。
+    refs: [theogony]
+  - name: 欧律比亚
+    name_original: Eurybia
+    story: 蓬托斯之女；与克瑞俄斯生阿斯特赖俄斯，风与星辰都由这一支出。
+    refs: [theogony]
+  - name: 俄刻阿诺斯
+    name_original: Oceanus
+    story: 环绕大地的河，不是海；与忒堤斯生三千河神与三千大洋神女。
+    refs: [theogony]
+  - name: 忒堤斯
+    name_original: Tethys
+    story: 俄刻阿诺斯之妻，河神与海仙女的母亲；荷马写她与丈夫一同住在世界的边上。
+    refs: [theogony, iliad]
+  - name: 波赛顿
+    name_original: Poseidon
+    story: 拈阄得灰海；与安菲特里忒生特里同，荷马写他发怒时海会翻，站在阿开亚一边。
+    refs: [iliad, theogony]
+  - name: 安菲特里忒
+    name_original: Amphitrite
+    story: 涅柔斯与多里斯之女，波赛顿之妻，特里同之母；神谱只在家谱里点她。
+    refs: [theogony]
+  - name: 特里同
+    name_original: Triton
+    story: 波赛顿与安菲特里忒之子，住在父母的金屋里，掌海的深处。
+    refs: [theogony]
+  - name: 忒提斯
+    name_original: Thetis
+    story: 涅柔斯之女，阿基琉斯之母；荷马写她为儿子招来众姐妹，一同在海边哭。
+    refs: [theogony, iliad]
+  - name: 普罗透斯
+    name_original: Proteus
+    story: 为波赛顿牧海豹的老神，能变水、变火、变兽；墨涅拉俄斯按住他才问出归途。
+    refs: [odyssey]
+  - name: 琉科忒亚
+    name_original: Leucothea
+    story: 从浪里出来的海女神，把腰带借给快淹死的奥德修斯，教他浮水。
+    refs: [odyssey]
+  - name: 帕莱蒙
+    name_original: Palaemon
+    story: 伊诺抱着儿子墨利刻耳忒斯跳海，母子成了海神：她叫琉科忒亚，他叫帕莱蒙，专救遇风的水手。
+    refs: [library]
 legacy:
   - 现代语言里「海神」几乎专指波赛顿；蓬托斯、涅柔斯这些名字，只剩在神话手册与水族的拉丁学名里。

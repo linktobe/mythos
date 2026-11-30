@@ -4,39 +4,105 @@ entity_type: 群体
 name: 天空众神
 name_original: "Sky Gods"
 aliases: [天空诸神, 天上的神]
-summary: 管天的一批：天空本身（乌拉诺斯）、上层的光（埃忒耳、日月晨）、风与虹，以及拈阄得天的宙斯。
+summary: 从天空本身到天气：乌拉诺斯是天穹，埃忒耳与赫墨拉是上层的光，赫利俄斯、塞勒涅、厄俄斯行于天，伊里斯传信，风神吹。原典没有这个统称。
 role:
-  title: "天上有好几层"
-  brief: "神谱里「天」不是一个位置：先有天空本身，再有上层的光，然后才是宙斯的雷电。本编按「居于天、掌天象」把他们归在一起。"
+  title: "天有几层"
+  brief: "天穹、上层的光、日月晨、风与虹；神谱把它们分在不同支上，本编按「居于天、掌天象」归成一类。"
 identity:
   lineage:
-    - { id: primordial, note: 乌拉诺斯与埃忒耳一系 }
-    - { id: titan, note: 许佩里翁所生的日月晨 }
-    - { id: olympian, note: 宙斯一系 }
+    - { id: primordial, note: 乌拉诺斯、埃忒耳、赫墨拉 }
+    - { id: titan, note: 赫利俄斯、塞勒涅、厄俄斯、阿斯特赖俄斯 }
+    - { id: olympian, note: 宙斯 }
   camp:
     - { id: neutral, note: 宙斯为奥林帕斯一方，余者多不论阵营 }
   realm:
     - { id: sky }
 narrative:
-  - text: 天空本身是第一位统治者：盖亚生下与他等大的星空，覆盖她全身，是众神稳固的居所；他被克洛诺斯一刀阉下，此后不再出现。
+  - text: 天穹本身是第一位统治者：盖亚生下与他等大的星空，覆盖她全身，是众神稳固的居所；他被克洛诺斯一刀割下，此后不再出现。
     refs: [theogony]
     at: { theogony: "126–138, 176–206" }
-  - text: 神谱把上层的光另排了一路：黑夜与厄瑞玻斯生下埃忒耳与白昼；许佩里翁与忒亚生下赫利俄斯、塞勒涅与厄俄斯——日、月、晨都在天上走。
-    refs: [theogony]
-    at: { theogony: "124–125, 371–374" }
-  - text: 宙斯拈阄分得天空，雷电从他手里落向人间；三兄弟分治之后，他是这一群里唯一还掌权的一位。
+  - text: 上层的光另排一路：夜与厄瑞玻斯生埃忒耳与赫墨拉（白昼）；许佩里翁与忒亚生赫利俄斯、塞勒涅与厄俄斯。日、月、晨都在天上走，赫利俄斯驾车，厄俄斯每晨从水上起来。
     refs: [theogony, iliad]
-    at: { theogony: "881–885", iliad: "15" }
-  - text: 风与虹也算在这一群：厄俄斯与阿斯特赖俄斯生下西风、北风与南风；伊里斯是众神的信使，来去于天与地之间。
+    at: { theogony: "124–125, 371–374", iliad: "8" }
+  - text: 星与风在同一条支上：欧律比亚与克瑞俄斯生阿斯特赖俄斯，厄俄斯再与阿斯特赖俄斯生下西风仄费洛斯、北风玻瑞阿斯、南风诺托斯，以及启明星和满天星辰。神谱的风只有这三支。
     refs: [theogony]
-    at: { theogony: "266–269, 378–380" }
+    at: { theogony: "375–382" }
+  - text: 虹与信使：伊里斯是陶玛斯与厄勒克特拉之女，往来于神与人之间；神谱还写她下到斯堤克斯的岩屋，用金瓶取那誓水，带回奥林帕斯供众神起誓。
+    refs: [theogony]
+    at: { theogony: "265–269, 775–806" }
+  - text: 宙斯的天是拈阄得来的：三兄弟分治，他得广天与云；独眼巨人为他铸了雷电，他以此压住诸神与凡人。
+    refs: [iliad, theogony]
+    at: { iliad: "15", theogony: "504–506" }
+  - text: 但「天空众神」不是原典的类目：天穹、上层的光、日月晨与风虹分属不同的生成线；本编只按「居于天、掌天象」归成一类，凡只见于后世的名字不收。
+    refs: [theogony]
+    at: { theogony: "116–138, 371–382" }
 variants:
-  - claim: 「天空众神」不是原典的类目。天空本身、上层的光、天气与风，在神谱里分属不同的生成线；本编按「居于天」归成一类，不代表他们同源。
+  - claim: 神谱只列西、北、南三风，东风欧洛斯不在他的名单里；四风并举是后来的常见排法，本编不把它算作神谱的说法。
+    refs: [theogony, aeneid]
+    at: { theogony: "378–382", aeneid: "1" }
+  - claim: 乌拉诺斯不是「掌天象的神」，他就是天空本身：神谱说他覆在盖亚身上、与她等大，名字即「天」。本编把他列在天穹一栏。
     refs: [theogony]
-    at: { theogony: "124–138, 371–380" }
+    at: { theogony: "126–138" }
 relations:
-  - { target: gaia, kind: 亲缘, detail: 乌拉诺斯为其独自所生, refs: [theogony] }
   - { target: uranus, kind: 从属, detail: 天空本身，第一任统治者, refs: [theogony] }
-  - { target: zeus, kind: 从属, detail: 得天空，掌雷电, refs: [theogony] }
+  - { target: zeus, kind: 从属, detail: 拈阄得广天与云，掌雷电, refs: [iliad] }
+  - { target: gaia, kind: 亲缘, detail: 乌拉诺斯由她独自所生, refs: [theogony] }
+profiles:
+  - name: 乌拉诺斯
+    name_original: Uranus
+    story: 天穹本身，盖亚所生、与她等大，覆在她身上；第一任统治者，被克洛诺斯割下。
+    refs: [theogony]
+  - name: 埃忒耳
+    name_original: Aether
+    story: 夜与厄瑞玻斯所生的「上层的光」，与白昼同胎，是天上最清亮的一层。
+    refs: [theogony]
+  - name: 赫墨拉
+    name_original: Hemera
+    story: 白昼；与兄弟埃忒耳一同从黑暗里出生，此后与夜轮流占据天与地。
+    refs: [theogony]
+  - name: 赫利俄斯
+    name_original: Helios
+    story: 许佩里翁与忒亚之子，驾日车行天，日落时沉进俄刻阿诺斯。
+    refs: [theogony, iliad]
+  - name: 塞勒涅
+    name_original: Selene
+    story: 月；同父母所生，与兄长赫利俄斯分掌昼夜，神谱只给她一行。
+    refs: [theogony]
+  - name: 厄俄斯
+    name_original: Eos
+    story: 晨；与阿斯特赖俄斯生三风与满天星辰，每晨从水上起来，光照凡人与不死者。
+    refs: [theogony]
+  - name: 阿斯特赖俄斯
+    name_original: Astraeus
+    story: 欧律比亚与克瑞俄斯之子；风神与星辰都由他这一支出，名字即「星」。
+    refs: [theogony]
+  - name: 伊里斯
+    name_original: Iris
+    story: 陶玛斯与厄勒克特拉之女，众神的信使；神谱写她到冥界取斯堤克斯的水，供众神起誓。
+    refs: [theogony]
+  - name: 玻瑞阿斯
+    name_original: Boreas
+    story: 北风，厄俄斯之子；荷马写他受伊里斯之召，去吹旺火葬堆的火。
+    refs: [theogony, iliad]
+  - name: 仄费洛斯
+    name_original: Zephyrus
+    story: 西风；荷马写伊里斯把他与玻瑞阿斯一同唤去，吹旺火葬堆的火。
+    refs: [theogony, iliad]
+  - name: 诺托斯
+    name_original: Notus
+    story: 南风；神谱把他与西、北二风并列为厄俄斯所生，没有给他单独的事迹。
+    refs: [theogony]
+  - name: 许阿得斯
+    name_original: Hyades
+    story: 尼萨的几位宁芙，宙斯把她们变成星，称「下雨的星」；赫西俄德拿它当农时的记号。
+    refs: [library, works-days]
+  - name: 普勒阿得斯
+    name_original: Pleiades
+    story: 阿特拉斯与普勒俄涅的七个女儿，成了天上的七颗星；荷马已把它当作航海的记号。
+    refs: [odyssey, library]
+  - name: 宙斯
+    name_original: Zeus
+    story: 拈阄得广天与云；独眼巨人为他铸雷电，他以此压住诸神，也压住凡人。
+    refs: [iliad, theogony]
 legacy:
   - 后世把「天神」几乎等同于宙斯；乌拉诺斯、埃忒耳这些名字退到谱系表里，只剩天文学还在用。

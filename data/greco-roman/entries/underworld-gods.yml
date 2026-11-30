@@ -4,41 +4,115 @@ entity_type: 群体
 name: 冥界众神
 name_original: "Underworld Gods"
 aliases: [冥府诸神, 冥界诸神]
-summary: 以黑帝斯与波瑟芬妮为首的一批：管亡魂、管冥河、管门户与岔路。原典没有给过这个统称。
+summary: 黑帝斯与波瑟芬妮所主的一批：死神、睡神、引魂的荷米斯、摆渡的卡戎、守门的克尔柏洛斯、判案的米诺斯与几条冥河。原典没有给过这个统称。
 role:
-  title: "地下的那一批"
-  brief: "他们不是靠血缘抱成的一团，是共管一片地方的同僚：主人、王后、摆渡人、守门的犬、岔路旁的女神。"
+  title: "地下的同僚"
+  brief: "一位主人、一位王后；死亡与睡眠住在近旁；一个摆渡人、一条狗、一位判官。他们不共居，也不共祭，只是同管一片地下。"
 identity:
   lineage:
-    - { id: olympian, note: 黑帝斯与波瑟芬妮主之 }
-    - { id: daimon, note: 冥河与亡魂的差役 }
+    - { id: olympian, note: 黑帝斯与波瑟芬妮为主 }
+    - { id: titan, note: 黑卡蒂 }
+    - { id: primordial, note: 塔纳托斯、许普诺斯、摩罗斯、克尔皆夜所生 }
   camp:
     - { id: underworld }
   realm:
     - { id: underworld }
 narrative:
-  - text: 荷马写冥界，主人是黑帝斯与波瑟芬妮，亡魂是没有血气的影子；奥德修斯在喀耳刻指点的地方挖沟引血，众魂从四面八方涌来。
+  - text: 荷马写冥界，主人是黑帝斯与「可怕的」波瑟芬妮，亡魂是没有血气的影子；奥德修斯在喀耳刻指点的地方挖沟引血，众魂从四面八方涌来。
     refs: [odyssey]
-    at: { odyssey: "10, 11" }
-  - text: 神谱给这一带排过家谱：黑夜生下睡与死、命数与报应；冥河斯堤克斯是俄刻阿诺斯的女儿，众神以她的水起誓，违誓者一年不得尝神食。
-    refs: [theogony]
-    at: { theogony: "211–232, 775–806" }
-  - text: 后来的班底更齐：摆渡的卡戎见于德尔菲的画与《米尼亚斯》；克尔柏洛斯守在门口；黑卡蒂分得三界的一份荣衔；受罚者另有坦塔洛斯、西西弗斯这些人。
-    refs: [pausanias, theogony]
-    at: { pausanias: "10", theogony: "310–312, 411–452" }
-  - text: 但「冥界众神」不是原典的词。本编按所辖之境把他们归成一群：他们不共居一处，也没有共同的祭仪，只是管着同一片地下。
+    at: { odyssey: "11" }
+  - text: 神谱把这一带的家谱排在夜的名下：黑夜生下摩罗斯、克尔、塔纳托斯与许普诺斯；睡与死住在冥界近旁，太阳照不到，许普诺斯温和，塔纳托斯心如铁石。荷马写二神受命，把萨耳佩冬的尸身抬回吕基亚。
+    refs: [theogony, iliad]
+    at: { theogony: "211–225, 758–766", iliad: "16" }
+  - text: 黑卡蒂是珀耳塞斯与阿斯忒里亚之女，宙斯给她天、地、海各一份；《得墨忒耳颂歌》里她听见波瑟芬妮被劫时的呼喊，此后执火把陪在冥后身边。
+    refs: [theogony, homeric-hymns]
+    at: { theogony: "404–452", homeric-hymns: "2" }
+  - text: 荷马末尾，荷米斯执金杖把求婚者的亡魂一路引到冥界。摆渡人卡戎不见于荷马与赫西俄德：保萨尼亚斯写德尔菲的《冥府图》里有他撑船渡魂，并提到史诗《米尼亚斯》也已写了这个人。
+    refs: [odyssey, pausanias]
+    at: { odyssey: "24", pausanias: "10" }
+  - text: 克尔柏洛斯是堤丰与厄喀德那之子，神谱说他五十个头，守在黑帝斯与波瑟芬妮的宅前——进去的摇尾，出去的吞掉。荷马写赫拉克勒斯曾把他从冥界牵出来。
+    refs: [theogony, odyssey, library]
+    at: { theogony: "306–332, 767–774", odyssey: "11", library: "2" }
+  - text: 荷马写米诺斯执金杖在冥界为亡魂判案；同处另有被罚的凡人——坦塔洛斯、西西弗斯、提提俄斯。他们是被判的囚徒，不是冥神。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+  - text: 冥河另有一路讲法：喀耳刻指点奥德修斯在阿刻戎与皮里佛勒戈同汇流处挖沟，又提到科基托斯与斯堤克斯；神谱说斯堤克斯是俄刻阿诺斯的长女，众神以她的水起誓，违誓者一年不饮不食，也不得入诸神的议事。
+    refs: [odyssey, theogony]
+    at: { odyssey: "10", theogony: "775–806" }
+  - text: 但「冥界众神」不是原典的词。他们不共居一处，也没有共同的祭仪；本编按所辖之境把他们归成一群，凡只见于后世的名字不收。
     refs: [odyssey]
     at: { odyssey: "11" }
 variants:
-  - claim: 冥界的范围一直在变：荷马的亡魂自己聚到沟边，没有摆渡人，也没有渡资；卡戎、三头犬与审判者，是后来一层层添上的。
+  - claim: 冥界的陈设是一层层添的：荷马的亡魂自己聚到沟边，没有摆渡人，也没有渡资与判官；卡戎最早见于德尔菲的壁画，守门犬与判官分案都是后来的说法。
     refs: [odyssey, pausanias]
     at: { odyssey: "11", pausanias: "10" }
+  - claim: 冥河的数目也不定：荷马点出阿刻戎、皮里佛勒戈同、科基托斯与斯堤克斯四条，勒忒（遗忘）不见于他；维吉尔写亡魂先饮勒忒水，才忘掉前生。
+    refs: [odyssey, aeneid]
+    at: { odyssey: "10", aeneid: "6" }
+  - claim: 判官不止米诺斯一人，是后来的安排：荷马只写米诺斯执金杖判案，拉达曼迪斯在《奥德赛》里住在极乐岛；维吉尔笔下，拉达曼迪斯已在冥界审案。
+    refs: [odyssey, aeneid]
+    at: { odyssey: "4, 11", aeneid: "6" }
 relations:
   - { target: underworld, kind: 从属, detail: 所辖之境, refs: [odyssey] }
   - { target: hades, kind: 从属, detail: 其主, refs: [odyssey] }
   - { target: persephone, kind: 从属, detail: 其王后, refs: [theogony] }
+  - { target: hekate, kind: 从属, detail: 执火把陪侍冥后, refs: [homeric-hymns] }
+  - { target: thanatos, kind: 从属, detail: 死神, refs: [theogony] }
+  - { target: hypnos, kind: 从属, detail: 睡神, refs: [theogony] }
+  - { target: moros, kind: 从属, detail: 命数, refs: [theogony] }
   - { target: charon, kind: 从属, detail: 冥河摆渡人, refs: [pausanias] }
   - { target: cerberus, kind: 从属, detail: 守门者, refs: [theogony] }
-  - { target: hekate, kind: 从属, detail: 分得三界的一份荣衔, refs: [theogony] }
+  - { target: hermes, kind: 从属, detail: 受命引魂, refs: [odyssey] }
+  - { target: styx, kind: 从属, detail: 众神誓水, refs: [theogony] }
+  - { target: acheron, kind: 从属, detail: 亡魂所渡之河, refs: [odyssey] }
+profiles:
+  - name: 黑帝斯
+    name_original: Hades
+    story: 克洛诺斯与瑞亚之子，拈阄得地下；神谱写他的宫室在冥界门口，由三头犬看守。
+    refs: [theogony, iliad]
+  - name: 波瑟芬妮
+    name_original: Persephone
+    story: 得墨忒耳之女，宙斯把她许给黑帝斯；荷马称她「可怕的」，亡魂归这二人共管。
+    refs: [theogony, odyssey]
+  - name: 黑卡蒂
+    name_original: Hecate
+    story: 珀耳塞斯与阿斯忒里亚之女；神谱给她天、地、海各一份，颂歌里她执火把陪在冥后身边。
+    refs: [theogony, homeric-hymns]
+  - name: 塔纳托斯
+    name_original: Thanatos
+    story: 夜所生的死神，心如铁石，抓住谁就不放；他的住处连太阳也不照。
+    refs: [theogony]
+  - name: 许普诺斯
+    name_original: Hypnos
+    story: 夜的另一个儿子，能睡倒凡人与神；荷马写他受赫拉之托，在伊达山睡倒宙斯。
+    refs: [theogony, iliad]
+  - name: 摩罗斯
+    name_original: Moros
+    story: 夜所生的「命数」，凡人一出世就随之；神谱只给他一行，没有故事。
+    refs: [theogony]
+  - name: 克尔
+    name_original: Ker
+    story: 夜所生的致死之劫；荷马把它画在阿基琉斯的盾上，与人争抢伤者。
+    refs: [theogony, iliad]
+  - name: 厄里倪厄斯
+    name_original: Erinyes
+    story: 乌拉诺斯被割时血滴落地所生；荷马说他们住在地下，专追罚背誓的人。
+    refs: [theogony, iliad]
+  - name: 卡戎
+    name_original: Charon
+    story: 撑船渡魂的老人；不见于荷马与赫西俄德，保萨尼亚斯写德尔菲的壁画上已有他。
+    refs: [pausanias]
+  - name: 克尔柏洛斯
+    name_original: Cerberus
+    story: 堤丰与厄喀德那之子，神谱说他五十个头；守门只放进去，不放出来。
+    refs: [theogony]
+  - name: 米诺斯
+    name_original: Minos
+    story: 宙斯与欧罗巴之子，克里特之王；荷马写他执金杖在冥界为亡魂判案。
+    refs: [odyssey]
+  - name: 荷米斯
+    name_original: Hermes
+    story: 宙斯之子、奥林帕斯信使；荷马写他执金杖，把求婚者的亡魂一路引到冥界。
+    refs: [odyssey]
 legacy:
-  - 后世把冥界画成一个有门、有河、有审判庭的王国；原典给的是主人、几条河与几个受罚者，其余是后来补的。
+  - 后世把冥界画成有城门、有审判庭、有渡资的王国；原典给的是主人、几条河、一个守门的和几个受罚的，其余是后来添的。

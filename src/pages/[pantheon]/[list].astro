@@ -27,7 +27,12 @@ const items = system.entries
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib);
   });
 
-const unit = section.key === 'object' ? '件' : section.key === 'place' ? '处' : section.key === 'event' ? '起' : '类';
+const unit =
+  section.types.length > 1 ? '条'
+  : section.key === 'object' ? '件'
+  : section.key === 'place' ? '处'
+  : section.key === 'event' ? '起'
+  : '类';
 const relationKindCount = new Set(system.entries.flatMap((e: any) => e.relations.map((r: any) => r.kind))).size;
 ---
 

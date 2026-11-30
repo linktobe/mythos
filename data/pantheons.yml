@@ -128,20 +128,15 @@
       route: ''
       types: [神祇, 泰坦, 宁芙]
     - key: beast
-      label: 异兽
-      desc: 神与人之外的另一群生民
+      label: 异兽与器物
+      desc: 神与人之外的生民，兵刃、宝器与神物
       route: shou
-      types: [异兽]
+      types: [异兽, 器物]
     - key: allusion
       label: 典故
       desc: 神话在后来语言里留下的说法
       route: diangu
       types: [典故, 英雄]
-    - key: object
-      label: 器物
-      desc: 兵刃、宝器与神物
-      route: qi
-      types: [器物]
     - key: group
       label: 群体
       desc: 神的集团与谱系
@@ -159,9 +154,8 @@
       types: [事件]
   order:
     entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, kronos, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous]
-    beast: [typhon, echidna, medusa, cyclops, cerberus, hydra, chimera, sphinx, sirens, minotaur]
+    beast: [typhon, echidna, medusa, cyclops, cerberus, hydra, chimera, sphinx, sirens, minotaur, kronos-sickle, asclepius-staff, golden-fleece, cornucopia]
     allusion: [achilles-heel, pandoras-box, promethean-fire, atlas-burden, sisyphus-stone, tantalus-torment, augean-stables, ariadnes-thread, daedalus-wings, narcissus, cassandra, pygmalion, heracles-choice, damocles-sword, ship-of-theseus, odysseus, zeus-law, penelopes-web]
-    object: [kronos-sickle, asclepius-staff, golden-fleece, cornucopia]
     group: [primordials, titans, dodekatheon, moirai, hecatoncheires, underworld-gods, sea-gods, sky-gods]
     place: [olympus, tartarus, underworld, elysium, styx, acheron]
     event: [titanomachy, gigantomachy, deucalion-flood, argonauts, seven-against-thebes, trojan-war]

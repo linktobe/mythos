@@ -16,3 +16,7 @@
 /tu/          /norse/              301
 /norse/tu     /norse/              301
 /norse/tu/    /norse/              301
+
+# 分栏合并：古希腊罗马的器物并入异兽
+/greco-roman/qi    /greco-roman/shou/   301
+/greco-roman/qi/   /greco-roman/shou/   301

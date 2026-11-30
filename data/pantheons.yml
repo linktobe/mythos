@@ -153,9 +153,9 @@
       route: shi
       types: [事件]
   order:
-    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, kronos, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous]
+    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, hecatoncheires, kronos, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous]
     beast: [typhon, echidna, medusa, cyclops, cerberus, hydra, chimera, sphinx, sirens, minotaur, kronos-sickle, asclepius-staff, golden-fleece, cornucopia]
     allusion: [achilles-heel, pandoras-box, promethean-fire, atlas-burden, sisyphus-stone, tantalus-torment, augean-stables, ariadnes-thread, daedalus-wings, narcissus, cassandra, pygmalion, heracles-choice, damocles-sword, ship-of-theseus, odysseus, zeus-law, penelopes-web]
-    group: [primordials, titans, dodekatheon, moirai, hecatoncheires, underworld-gods, sea-gods, sky-gods]
+    group: [primordials, titans, dodekatheon, moirai, underworld-gods, sea-gods, sky-gods]
     place: [olympus, tartarus, underworld, elysium, styx, acheron]
     event: [titanomachy, gigantomachy, deucalion-flood, argonauts, seven-against-thebes, trojan-war]

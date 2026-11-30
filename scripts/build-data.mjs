@@ -417,7 +417,9 @@ for (const p of pantheons) {
     for (const r of e.relations) {
       if (!entryIds.has(r.target)) fail(`${p.id}/${e.id}: relation target "${r.target}" 不存在`);
       if (r.target === e.id) fail(`${p.id}/${e.id}: 不能指向自己`);
-      checkRefs(`${p.id}/${e.id}: relations -> ${r.target}`, r.refs);
+      // 关系原则上只用原典与汇编；极少数关系只有后世重述可依（如厄科与纳西瑟斯只见于奥维德），
+      // 故放开到 T2。这类关系的 detail 里须写明出处层级。
+      checkRefs(`${p.id}/${e.id}: relations -> ${r.target}`, r.refs, ['T0', 'T1', 'T2']);
     }
   }
 

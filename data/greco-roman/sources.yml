@@ -203,6 +203,19 @@
   url: https://www.thelatinlibrary.com/cicero/tusc5.shtml
   note: 罗马人的哲学随笔，第五卷论「幸福能否抵消不幸」。「达摩克利斯之剑」是其中一则举例，也是这一典故今存最早的出处。
 
+- id: aeneid
+  pantheon: greco-roman
+  tier: T2
+  title: 埃涅阿斯纪
+  original: Aenēis
+  work: 维吉尔
+  work_original: Virgil, Aeneid
+  date: 公元前 29–前 19 年
+  lang: 拉丁语
+  unit: 卷
+  url: https://www.theoi.com/Text/VirgilAeneid6.html
+  note: 十二卷史诗，前六卷仿《奥德赛》，后六卷仿《伊利亚特》，把希腊神话接成罗马的建国史。第六卷写冥界，是卡戎与亡魂渡河最主要的古代文本。
+
 - id: orphic-fragments
   pantheon: greco-roman
   tier: T1

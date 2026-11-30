@@ -35,6 +35,47 @@ variants:
   - claim: 盖亚同时属于两代：她是自行出现的原始神，又是泰坦的母亲。这一个人身上的重叠，正是「原始神与泰坦」常被混为一谈的来由。
     refs: [theogony]
     at: { theogony: "116–138" }
+profiles:
+  - name: 卡俄斯
+    name_original: Chaos
+    story: 最先出现的那个；没有父母，没有形象，后文里更像天地之间的一处空档。
+    refs: [theogony]
+  - name: 盖亚
+    name_original: Gaia
+    story: 大地本身；泰坦、独眼巨人与百臂巨人都出自她，她不与人结合就生出星空、群山与海。
+    refs: [theogony]
+  - name: 塔尔塔罗斯
+    name_original: Tartarus
+    story: 大地之下最深处；与盖亚生下堤丰，战败的泰坦后来囚在这里。
+    refs: [theogony]
+  - name: 厄洛斯
+    name_original: Eros
+    story: 最漂亮的一位不死者，能叫人和神都失了主张；神谱把他排在开天辟地的这一批里。
+    refs: [theogony]
+  - name: 厄瑞玻斯
+    name_original: Erebus
+    story: 卡俄斯所生的黑暗；与倪克斯生下埃忒耳与赫墨拉。
+    refs: [theogony]
+  - name: 倪克斯
+    name_original: Nyx
+    story: 黑夜；独自生下睡、死、命数、报应这一批，神谱里她生育最多。
+    refs: [theogony]
+  - name: 埃忒耳
+    name_original: Aether
+    story: 明亮的上层空气；倪克斯与厄瑞玻斯所生，与白昼赫墨拉相对。
+    refs: [theogony]
+  - name: 赫墨拉
+    name_original: Hemera
+    story: 白昼；与兄弟埃忒耳一同从黑暗里出生，此后与夜轮流占据天地。
+    refs: [theogony]
+  - name: 乌拉诺斯
+    name_original: Uranus
+    story: 天空；盖亚独自所生，却与卡俄斯这一批并列——本编把他归在这一代，他另有专条。
+    refs: [theogony]
+  - name: 蓬托斯
+    name_original: Pontus
+    story: 荒芜的海；盖亚不经婚配所生，与星空、群山同批。
+    refs: [theogony]
 relations:
   - { target: titans, kind: 亲缘, detail: 下一代；盖亚与乌拉诺斯生下他们, refs: [theogony] }
   - { target: typhon, kind: 亲缘, detail: 盖亚与塔尔塔罗斯所生, refs: [theogony] }

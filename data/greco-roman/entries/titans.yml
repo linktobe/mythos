@@ -35,6 +35,55 @@ variants:
   - claim: 他们与原始神的界线在生成方式上：原始神无父无母自行出现，泰坦是盖亚与乌拉诺斯所生。两代都「在奥林帕斯之前」，但不是一个层次。
     refs: [theogony]
     at: { theogony: "116–138" }
+profiles:
+  - name: 俄刻阿诺斯
+    name_original: Oceanus
+    story: 最年长的儿子；环绕大地的河，与忒堤斯生下三千河神与大洋神女。
+    refs: [theogony]
+  - name: 科俄斯
+    name_original: Coeus
+    story: 与福柏结合，生下勒托与阿斯忒里亚；阿波罗、阿提密斯与黑卡蒂三支都从他这一房出。
+    refs: [theogony]
+  - name: 克瑞俄斯
+    name_original: Crius
+    story: 与欧律比亚生下阿斯忒赖俄斯、帕拉斯与珀耳塞斯；神谱只点名字，没有给他一段自己的故事。
+    refs: [theogony]
+  - name: 许佩里翁
+    name_original: Hyperion
+    story: 与忒亚生下赫利俄斯、塞勒涅与厄俄斯；日、月、晨三支力量都从他这一房出。
+    refs: [theogony]
+  - name: 伊阿珀托斯
+    name_original: Iapetus
+    story: 与克吕墨涅生下阿特拉斯、墨诺提俄斯、普罗米修斯与厄庇墨透斯；四子撑天、盗火、犯错，泰坦里他这一房最常出现在人的故事中。
+    refs: [theogony]
+  - name: 克洛诺斯
+    name_original: Cronus
+    story: 最年幼也最凶：推翻乌拉诺斯，吞下自己的子女，最后被宙斯推翻，战败后囚于塔尔塔罗斯。
+    refs: [theogony]
+  - name: 忒亚
+    name_original: Theia
+    story: 与许佩里翁结合；名字就是「女神」，神谱没有给她别的事迹，只借她的生育接上日月。
+    refs: [theogony]
+  - name: 瑞亚
+    name_original: Rhea
+    story: 克洛诺斯之妻，六个子女都由她生；宙斯出生时她把石头裹进襁褓递过去，把儿子藏在克里特。
+    refs: [theogony]
+  - name: 忒弥斯
+    name_original: Themis
+    story: 与宙斯生下时序三女神与摩伊赖；名字即「成规、律法」，她没有自己的故事。
+    refs: [theogony]
+  - name: 谟涅摩叙涅
+    name_original: Mnemosyne
+    story: 与宙斯生下九位缪斯；名字即「记忆」——诗乐所本，就是记得住这件事。
+    refs: [theogony]
+  - name: 福柏
+    name_original: Phoebe
+    story: 与科俄斯结合，生勒托与阿斯忒里亚；名字与阿波罗的别号「福玻斯」同出「明亮」一词。
+    refs: [theogony]
+  - name: 忒堤斯
+    name_original: Tethys
+    story: 俄刻阿诺斯之妻，与他生下众河神与大洋神女；后世常把她与涅瑞斯之女忒提斯混为一人，是两回事。
+    refs: [theogony]
 relations:
   - { target: titanomachy, kind: 从属, detail: 战败的一方, refs: [theogony] }
   - { target: tartarus, kind: 从属, detail: 战后囚于此, refs: [theogony] }

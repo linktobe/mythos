@@ -1,0 +1,48 @@
+id: chaos
+pantheon: greco-roman
+entity_type: 神祇
+name: 卡俄斯
+name_original: "Chaos"
+aliases: [混沌, 卡奥斯]
+summary: 神谱开头第一个出现的那个东西。没有父母，没有形象，也没有故事。
+role:
+  title: "最先有的那个"
+  brief: "它不是一个角色，是「最先有什么」这个问题的答案。神谱只说它先于盖亚出现，然后从它分出生与暗。"
+identity:
+  lineage:
+    - { id: primordial }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: beyond, note: 无固定居所；后文里更像天地之间的一处空档 }
+narrative:
+  - text: 神谱开头先交代「最先的是什么」：第一个是卡俄斯；其次是大胸的盖亚、幽暗的塔尔塔罗斯与厄洛斯。这四个都不是谁生的。
+    refs: [theogony]
+    at: { theogony: "116–125" }
+  - text: 从卡俄斯生出厄瑞玻斯与黑夜；黑夜又与厄瑞玻斯生下埃忒耳与白昼。它的作用只有这一层——一个开头，然后分出生与暗。
+    refs: [theogony]
+    at: { theogony: "116–125" }
+  - text: 它没有祭仪，没有神像，也没有一段属于自己的故事。神谱后文再提它，是提坦之战打到天地震荡时「卡俄斯也感到酷热」；在那里它更像一处地方，而不是一位神。
+    refs: [theogony]
+    at: { theogony: "687–712" }
+variants:
+  - claim: 「卡俄斯」指什么，原典没有解释：可以指空隙，也可以指张开的深口。把它读成「一团无序的物质」，是奥维德《变形记》开篇的写法——那里它是一堆没有形状、彼此冲突的原料。希腊古风期的用法没有这一层。
+    refs: [metamorphoses]
+    at: { metamorphoses: "1" }
+  - claim: 另有一路创世不从卡俄斯讲起：俄耳甫斯教以柯罗诺斯为第一因（详见「柯罗诺斯」条）。同一批希腊人留下了不止一套开头。
+    refs: [orphic-fragments]
+    at: { orphic-fragments: "68" }
+relations:
+  - { target: erebus, kind: 亲缘, detail: 母子, refs: [theogony] }
+  - { target: nyx, kind: 亲缘, detail: 母女, refs: [theogony] }
+  - { target: primordials, kind: 从属, detail: 自身即其中最先进者, refs: [theogony] }
+legacy:
+  - 近代把卡俄斯当成「宇宙之初的混乱」，物理学又借 chaos 造了「混沌」一词；这些用法都从奥维德那一层来，不是赫西俄德的用法。
+adaptations:
+  - work: "《哈迪斯》（Supergiant Games，2020）"
+    refs: [hades-game]
+    kind: 游戏
+    portrayal: "虚空里的那一位，只在「混沌之门」后与主角见面；它给祝福，也附一条诅咒，要跑完这一段才解除。"
+    divergences:
+      - "原典的卡俄斯没有形象，也不与人说话；游戏把它做成一团会交谈的东西，还替它安排了语气。"
+      - "原典里它不属于任何阵营；游戏把它放进门后的虚空，成为可选的另一条路。"

@@ -1,0 +1,43 @@
+id: echo
+pantheon: greco-roman
+entity_type: 宁芙
+name: 厄科
+name_original: "Echo"
+aliases: [艾可, 回声女神, 回声]
+summary: 山间的回声本身。原典只有一行；恋爱与形销骨立的那一段，是罗马人后来补上的。
+role:
+  title: "没有身体的那一位"
+  brief: "荷马颂歌里她只是山顶上的一圈回声，没有来历，也没有戏份。奥维德后来给她补了一段身世：话太多，被罚只能重复别人的最后几个字。"
+identity:
+  lineage:
+    - { id: daimon, note: 山中的宁芙 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth, note: 山林与山谷 }
+narrative:
+  - text: 荷马颂歌第十九篇《致潘》写潘在山间走动，清音的山中宁芙随着他起舞，在幽暗的泉水边歌唱；「回声」绕着山峰哀鸣。全篇提到她的，只有这一句。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "19" }
+  - text: 她没有家谱，也没有属于自己的故事。名字就是那件事本身——Ἠχώ 的本义即回声。希腊人把山谷里的回响叫成一位宁芙，如此而已；后来给她添上的恋爱与结局，都不在这部颂歌里。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "19" }
+variants:
+  - claim: 奥维德《变形记》第三卷给了她一段来历：她话多，赫拉去捉宙斯与山中的宁芙，被她一场长谈拖住，宁芙趁机走了；赫拉于是罚她只能复述别人说出的最后几个字。后来她爱上纳西瑟斯，被拒，躲进林中，身体一天天耗掉，只剩声音，骨头化作石头。
+    refs: [metamorphoses]
+    at: { metamorphoses: "3" }
+  - claim: 保萨尼亚斯在赫米奥涅记过一道「回声廊」：人在里面说话，至少响三遍。那是把她的名字安在一处回声上，不是她的故事；他记纳西瑟斯的两说里，也没有她。
+    refs: [pausanias]
+    at: { pausanias: "2" }
+legacy:
+  - 西文里的 echo 就是她的名字：声学上的回声、日常说的「附和」，用的都是这一位。汉语的「回声」只是译名，不含这一层。
+relations:
+  - { target: narcissus, kind: 情爱, detail: 求而不得，只能复述他的话；此说仅见奥维德，属 T2, refs: [metamorphoses] }
+adaptations:
+  - work: "《哈迪斯 II》（Supergiant Games，2025）"
+    refs: [hades-game-2]
+    kind: 游戏
+    portrayal: "哀悼原野里的亡魂，说话只肯重复听来的词；她把这一点做成祝福，能替墨利诺厄补回一条命。"
+    divergences:
+      - "原典里她是山间的回响本身，不是死者；游戏把她放进冥界，成了死在哀悼原野的宁芙。"
+      - "原典里被拒之后她只剩声音，什么都说不成；游戏给了她一个说话的办法——挑别人话里的词，拼成自己的句子。"

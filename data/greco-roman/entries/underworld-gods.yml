@@ -1,0 +1,44 @@
+id: underworld-gods
+pantheon: greco-roman
+entity_type: 群体
+name: 冥界众神
+name_original: "Underworld Gods"
+aliases: [冥府诸神, 冥界诸神]
+summary: 以黑帝斯与波瑟芬妮为首的一批：管亡魂、管冥河、管门户与岔路。原典没有给过这个统称。
+role:
+  title: "地下的那一批"
+  brief: "他们不是靠血缘抱成的一团，是共管一片地方的同僚：主人、王后、摆渡人、守门的犬、岔路旁的女神。"
+identity:
+  lineage:
+    - { id: olympian, note: 黑帝斯与波瑟芬妮主之 }
+    - { id: daimon, note: 冥河与亡魂的差役 }
+  camp:
+    - { id: underworld }
+  realm:
+    - { id: underworld }
+narrative:
+  - text: 荷马写冥界，主人是黑帝斯与波瑟芬妮，亡魂是没有血气的影子；奥德修斯在喀耳刻指点的地方挖沟引血，众魂从四面八方涌来。
+    refs: [odyssey]
+    at: { odyssey: "10, 11" }
+  - text: 神谱给这一带排过家谱：黑夜生下睡与死、命数与报应；冥河斯堤克斯是俄刻阿诺斯的女儿，众神以她的水起誓，违誓者一年不得尝神食。
+    refs: [theogony]
+    at: { theogony: "211–232, 775–806" }
+  - text: 后来的班底更齐：摆渡的卡戎见于德尔菲的画与《米尼亚斯》；克尔柏洛斯守在门口；黑卡蒂分得三界的一份荣衔；受罚者另有坦塔洛斯、西西弗斯这些人。
+    refs: [pausanias, theogony]
+    at: { pausanias: "10", theogony: "310–312, 411–452" }
+  - text: 但「冥界众神」不是原典的词。本编按所辖之境把他们归成一群：他们不共居一处，也没有共同的祭仪，只是管着同一片地下。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+variants:
+  - claim: 冥界的范围一直在变：荷马的亡魂自己聚到沟边，没有摆渡人，也没有渡资；卡戎、三头犬与审判者，是后来一层层添上的。
+    refs: [odyssey, pausanias]
+    at: { odyssey: "11", pausanias: "10" }
+relations:
+  - { target: underworld, kind: 从属, detail: 所辖之境, refs: [odyssey] }
+  - { target: hades, kind: 从属, detail: 其主, refs: [odyssey] }
+  - { target: persephone, kind: 从属, detail: 其王后, refs: [theogony] }
+  - { target: charon, kind: 从属, detail: 冥河摆渡人, refs: [pausanias] }
+  - { target: cerberus, kind: 从属, detail: 守门者, refs: [theogony] }
+  - { target: hekate, kind: 从属, detail: 分得三界的一份荣衔, refs: [theogony] }
+legacy:
+  - 后世把冥界画成一个有门、有河、有审判庭的王国；原典给的是主人、几条河与几个受罚者，其余是后来补的。

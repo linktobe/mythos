@@ -1,0 +1,35 @@
+id: asclepius-staff
+pantheon: greco-roman
+entity_type: 器物
+name: 阿斯克勒庇俄斯之杖
+name_original: "Rod of Asclepius"
+aliases: [蛇杖, 医神之杖]
+summary: 医神手里那根杖，杖上盘着一条蛇。今天医院与救护车上的标记，就是它。
+role:
+  title: "一根杖，一条蛇"
+  brief: "保萨尼亚斯看埃皮达鲁斯的神像，记下的正是这个姿势：一手拄杖，一手按在蛇头上。蛇不是装饰——埃皮达鲁斯的蛇是驯的，养在神域里，是医神的神物。"
+identity:
+  lineage:
+    - { id: daimon, note: 医神所执之器 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth, note: 埃皮达鲁斯 }
+narrative:
+  - text: 保萨尼亚斯记埃皮达鲁斯的神像：象牙与黄金，坐像，一手拄杖，另一只手按在蛇头上；旁边还卧着一条狗。
+    refs: [pausanias]
+    at: { pausanias: "2" }
+  - text: 蛇不是雕来配相的。他写埃皮达鲁斯的蛇是驯的，其中一种偏黄，只此一地有，被当作医神的神物；神域之内还有一条规矩——不许出生，也不许死亡。
+    refs: [pausanias]
+    at: { pausanias: "2" }
+  - text: 杖本身没有被写进任何一段故事。它不是兵器，也没有来历，只是神像的一个姿势；希腊人替它留下的只有物证，没有叙事。
+    refs: [pausanias]
+    at: { pausanias: "2" }
+relations:
+  - { target: asclepius, kind: 从属, detail: 医神所执之杖, refs: [pausanias] }
+legacy:
+  - text: 罗马人把医神请到台伯河中的岛上，蛇也跟着过去；奥维德《变形记》末卷写的正是这条蛇从埃皮达鲁斯渡海进罗马的经过。
+    refs: [metamorphoses]
+    at: { metamorphoses: "15" }
+  - 医神之杖成了医学的符号：世界卫生组织的徽记、救护车与药房门口那根缠蛇的杖，都是它。
+  - 常见的混淆：带翅膀的双蛇杖本是赫尔墨斯的商使杖，近代一些医学机构误拿来当标志；医神之杖只有一条蛇，也没有翅膀。

@@ -1,0 +1,43 @@
+id: asclepius
+pantheon: greco-roman
+entity_type: 神祇
+name: 阿斯克勒庇俄斯
+name_original: "Asclepius"
+aliases: [医神, 阿斯克勒皮俄斯, 埃斯库拉庇乌斯]
+summary: 阿波罗之子，凡人所生，后为医神。他能把死人救活，宙斯因此用雷把他击死。
+role:
+  title: "把死人救活的那一位"
+  brief: "他不是战神也不是王：荷马提到他时只说「凡人阿斯克勒庇俄斯之子」。他凭医术越过生死那条线，也因此被雷打死。"
+identity:
+  lineage:
+    - { id: demigod, note: 阿波罗之子，凡人科洛尼斯所生 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth, note: 埃皮达鲁斯等地有他的圣地 }
+narrative:
+  - text: 荷马只提他一次：阿伽门农要人召马卡翁来治伤，说马卡翁是「凡人阿斯克勒庇俄斯之子」——在史诗里，他是两位医生的父亲，不是主角。
+    refs: [iliad]
+    at: { iliad: "4" }
+  - text: 荷马颂歌第十六篇只有几行：他是阿波罗之子、疾病的医治者；科洛尼斯在陀提昂平原生下他，是凡人的大欢喜，也是痛苦中的安抚。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "16" }
+  - text: 《书库》记他的一生：阿波罗爱科洛尼斯，她却另有所爱。阿波罗杀了她；火葬时把孩子从柴堆里抢出，交给喀戎抚养。他学会医术，又从雅典娜那里得到戈耳工的血——左边的血杀人，右边的血救人，他用右边的血把死人救活。
+    refs: [library]
+    at: { library: "3" }
+  - text: 宙斯怕人从此不必再死，用雷把他击死；阿波罗一怒，杀了替宙斯造雷的独眼巨人，被罚给凡人当一年雇工。
+    refs: [library]
+    at: { library: "3" }
+variants:
+  - claim: 谁杀了科洛尼斯，《书库》说是阿波罗；保萨尼亚斯说是阿耳忒弥斯，并把火葬抢子写成赫尔墨斯所为。两种说法都留下，不取其一。
+    refs: [library, pausanias]
+    at: { library: "3", pausanias: "2" }
+  - claim: 出生地也有两说：忒萨利亚与埃皮达鲁斯。保萨尼亚斯引德尔菲的神谕，判归埃皮达鲁斯。
+    refs: [pausanias]
+    at: { pausanias: "2" }
+relations:
+  - { target: apollo, kind: 亲缘, detail: 父子, refs: [library] }
+  - { target: zeus, kind: 敌对, detail: 因起死回生被其以雷击死, refs: [library] }
+legacy:
+  - 罗马人把他叫作埃斯库拉庇乌斯，把蛇迎到台伯河中的岛上；医神之杖（见「阿斯克勒庇俄斯之杖」条）成了医学的符号。
+  - 希波克拉底誓言以他起誓；那是公元前后的医学文本，与荷马只提到名字的那位医生相隔数百年。

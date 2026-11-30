@@ -1,0 +1,48 @@
+id: charon
+pantheon: greco-roman
+entity_type: 神祇
+name: 卡戎
+name_original: "Charon"
+aliases: [冥河渡神, 摆渡人]
+summary: 在阿刻戎上摆渡亡魂的老船夫。荷马与赫西俄德都没有他；本编能核到最早的，是德尔菲一幅画上的老人。
+role:
+  title: "渡口的老人"
+  brief: "他最早的样子不是诗里的角色，而是画里的一个船夫：德尔菲那幅《冥府》，阿刻戎河上一条船，船头一位老人在摇桨。"
+identity:
+  lineage:
+    - { id: daimon, note: 冥府的差役 }
+  camp:
+    - { id: underworld }
+  realm:
+    - { id: underworld, note: 阿刻戎渡口 }
+narrative:
+  - text: 保萨尼亚斯记德尔菲的那幅画：波利格诺托斯把冥界画在墙上，一条河，水边生着芦苇，水里的鱼淡得像是影子；河上一条船，船头一位船夫在摇桨。那条河是阿刻戎。
+    refs: [pausanias]
+    at: { pausanias: "10" }
+  - text: 他判断画家依据的是史诗《米尼亚斯》：忒修斯与佩里托俄斯下到冥界，找不到「渡亡魂的船，老船夫卡戎撑的那一条」。诗里卡戎已经是个上了年纪的人，画上也照老人的样子画他。
+    refs: [pausanias]
+    at: { pausanias: "10" }
+  - text: 船上坐着新死的亡魂：一个少年，一个还是少女的女子，膝上抱一只箱子。船边的岸上另有人受罚——一个曾对父亲不敬的人，正被父亲掐住喉咙。卡戎只管撑他的船，这一层与他无关。
+    refs: [pausanias]
+    at: { pausanias: "10" }
+variants:
+  - claim: 那部《米尼亚斯》今只存残句，全靠保萨尼亚斯的转引；也就是说，我们最早读到的这个「老船夫」，是经由一位旅行家对着一幅画的转述留下的。
+    refs: [pausanias]
+    at: { pausanias: "10" }
+  - claim: 维吉尔《埃涅阿斯纪》第六卷写得更完整：他守着一条浑浊的河，只渡已经入土的人；未葬的亡魂在岸边徘徊，要等满一百年才过得去。这属 T2 的重述，本编只在异文里用它。
+    refs: [aeneid]
+    at: { aeneid: "6" }
+relations:
+  - { target: underworld, kind: 从属, detail: 在冥界摆渡亡魂, refs: [pausanias] }
+  - { target: acheron, kind: 从属, detail: 在这条河上撑船, refs: [pausanias] }
+legacy:
+  - 后世把他写成「冥河摆渡人」的固定形象，但丁的《神曲》接着用；本编所据的典籍里，他只是那幅画上的一位老人。
+  - 死者口中含一枚钱作渡资，是后世传说里的细节；本编所据的典籍没有这一笔。
+adaptations:
+  - work: "《哈迪斯》与《哈迪斯 II》（Supergiant Games，2020／2025）"
+    refs: [hades-game, hades-game-2]
+    kind: 游戏
+    portrayal: "两作里都是冥府的掌柜：站在渡口摆摊，卖祝福与补给，收的是亡魂的渡资。续作里那些钱被克洛诺斯熔了，改收金币。"
+    divergences:
+      - "原典的他只管撑船，不卖东西；游戏把「渡资」做成了商人的本钱，摆渡退成背景。"
+      - "原典里他是个没有一句台词的老船夫；游戏里他也不说话，只哼一声——若在他店里白拿东西，他会抄起船桨动手。"

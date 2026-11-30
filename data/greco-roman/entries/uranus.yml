@@ -1,0 +1,43 @@
+id: uranus
+pantheon: greco-roman
+entity_type: 神祇
+name: 乌拉诺斯
+name_original: "Uranus"
+aliases: [天空, 优拉诺斯]
+summary: 天空本身，盖亚的配偶，众神中第一个执掌全世界的；被克洛诺斯一刀阉下，从此退场。
+role:
+  title: "第一任统治者"
+  brief: "神谱的谱系从他和盖亚这一对起算：泰坦、独眼巨人、百臂巨人都是他们的子女。他的统治以恐惧维持，以一刀结束；那一刀划出了希腊神话的两代神。"
+identity:
+  lineage:
+    - { id: primordial }
+  camp:
+    - { id: neutral, note: 第一任统治者，被克洛诺斯推翻 }
+  realm:
+    - { id: sky }
+narrative:
+  - text: 盖亚生出「星空」，与他等大，覆盖她全身，是众神稳固的居所；她随后与他结合，生下十二位提坦、独眼巨人与百臂巨人。
+    refs: [theogony]
+    at: { theogony: "126–153" }
+  - text: 他憎恨子女，一出生就把他们藏进地底，不见天光；盖亚被打磨得喘不过气，打了燧石镰刀，策动儿子们动手。
+    refs: [theogony]
+    at: { theogony: "154–182" }
+  - text: 克洛诺斯从埋伏处割下他的生殖器。落地的血滴生出复仇女神、披甲的巨人与梣树宁芙；抛进海里的那一部分，生出了阿芙罗黛蒂。此后他不再接近盖亚。
+    refs: [theogony]
+    at: { theogony: "176–206" }
+  - text: 他退场时留下一个称呼：神谱说他咒骂子女「紧张过度、做了可怕的事」，叫他们「提坦」——这个名字的意思就是「绷紧的人」。
+    refs: [theogony]
+    at: { theogony: "207–210" }
+variants:
+  - claim: 《书库》写得更简：他与盖亚生下百臂三兄弟、独眼三兄弟与提坦，然后被克洛诺斯阉割；藏子与策动的经过都省了。
+    refs: [library]
+    at: { library: "1" }
+relations:
+  - { target: gaia, kind: 婚姻, detail: 配偶，生下提坦一族, refs: [theogony] }
+  - { target: titans, kind: 亲缘, detail: 父子, refs: [theogony] }
+  - { target: cyclops, kind: 亲缘, detail: 父子, refs: [theogony] }
+  - { target: hecatoncheires, kind: 亲缘, detail: 父子, refs: [theogony] }
+  - { target: kronos, kind: 亲缘, detail: 父子，被其阉割, refs: [theogony] }
+  - { target: aphrodite, kind: 化生, detail: 被割下的部分入海所生, refs: [theogony] }
+legacy:
+  - 天王星用他的名字命名；那是十八世纪的事，与原典的天空神只有名字相同。

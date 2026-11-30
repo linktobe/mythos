@@ -1,0 +1,44 @@
+id: sea-gods
+pantheon: greco-roman
+entity_type: 群体
+name: 海洋众神
+name_original: "Sea Gods"
+aliases: [海洋诸神, 海神们]
+summary: 管海的一批：原初的蓬托斯、环地的俄刻阿诺斯、奥林帕斯分治后的波赛顿，还有涅柔斯与五十位海仙女。
+role:
+  title: "三套水的家谱"
+  brief: "「海神」不是一位，也不是一套：神谱里有原初的海、环地的河，还有拈阄分到海域的那位奥林帕斯神。"
+identity:
+  lineage:
+    - { id: primordial, note: 蓬托斯一系 }
+    - { id: titan, note: 俄刻阿诺斯与忒堤斯一系 }
+    - { id: olympian, note: 波赛顿一系 }
+  camp:
+    - { id: neutral, note: 波赛顿在神界争斗中站奥林帕斯一方，余者多不预 }
+  realm:
+    - { id: sea }
+narrative:
+  - text: 神谱从蓬托斯讲起：盖亚独自生下荒芜的海，蓬托斯又与她生下涅柔斯、陶玛斯、福耳库斯、刻托与欧律比亚。
+    refs: [theogony]
+    at: { theogony: "131–132, 233–239" }
+  - text: 涅柔斯与多里斯生下五十位海仙女；俄刻阿诺斯与忒堤斯另生三千河神与大洋神女——海与环地的水，在神谱里是并行的两套。
+    refs: [theogony]
+    at: { theogony: "240–264, 337–370" }
+  - text: 波赛顿拈阄分得海域，与安菲特里忒生下特里同；他是奥林帕斯十二神之一，发怒时海会翻，荷马写他在特洛伊战争里站在阿开亚一边。
+    refs: [theogony, iliad]
+    at: { theogony: "881–885, 930–933", iliad: "13–14" }
+  - text: 海上另有会变形的老神普罗透斯：墨涅拉俄斯在法罗斯岛按住他，才问出归途；这一类海神不在奥林帕斯的席位上。
+    refs: [odyssey]
+    at: { odyssey: "4" }
+variants:
+  - claim: 「海洋众神」不是原典的类目。蓬托斯是原初的海，俄刻阿诺斯是环绕大地的水，波赛顿是分治后的海域——三者层次不同，不是一个位置上的三种异说。
+    refs: [theogony]
+    at: { theogony: "131–138, 337–370, 881–885" }
+relations:
+  - { target: poseidon, kind: 从属, detail: 得海，奥林帕斯一方, refs: [theogony] }
+  - { target: aphrodite, kind: 从属, detail: 生自海沫，非海神而列于此, refs: [theogony] }
+  - { target: achelous, kind: 从属, detail: 河神，俄刻阿诺斯与忒堤斯之子, refs: [theogony] }
+  - { target: styx, kind: 从属, detail: 俄刻阿诺斯之女，冥界之水, refs: [theogony] }
+  - { target: sirens, kind: 从属, detail: 居海上，以歌声诱人, refs: [odyssey] }
+legacy:
+  - 现代语言里「海神」几乎专指波赛顿；蓬托斯、涅柔斯这些名字，只剩在神话手册与水族的拉丁学名里。

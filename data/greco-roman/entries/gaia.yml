@@ -1,0 +1,46 @@
+id: gaia
+pantheon: greco-roman
+entity_type: 神祇
+name: 盖亚
+name_original: "Gaia"
+aliases: [大地, 地母, 该亚]
+summary: 大地本身。卡俄斯之后第二个出现，自己生出星空、群山与海，又生下泰坦与百臂巨人。
+role:
+  title: "大地本人"
+  brief: "她不是「土地女神」，就是土地：神谱说她是一切不死者的稳固根基。她生育、策划、劝告，凡是她动手的地方，都有一代神被换掉。"
+identity:
+  lineage:
+    - { id: primordial }
+  camp:
+    - { id: olympus, note: 提坦之战中站到宙斯一边 }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 神谱开头先交代「最先的是什么」：第一个是卡俄斯；其次就是「大胸的盖亚」，一切不死者的稳固根基。她自行出现，没有谁生她。
+    refs: [theogony]
+    at: { theogony: "116–125" }
+  - text: 她不与谁结合，就生出星空、起伏的群山与荒芜的海；随后与乌拉诺斯结合，生下十二位提坦，又生下独眼巨人与百臂巨人。
+    refs: [theogony]
+    at: { theogony: "126–163" }
+  - text: 乌拉诺斯把子女统统藏进地底，她被打磨得喘不过气。她自己打出灰色的燧石，做了一把大镰刀，把计划告诉儿子们；众子都不敢应声，只有克洛诺斯开口。
+    refs: [theogony]
+    at: { theogony: "161–182" }
+  - text: 乌拉诺斯被阉之后不再接近她。她又与塔尔塔罗斯生下堤丰；提坦之战僵持十年时，是她劝众神把百臂巨人从地底放出来。
+    refs: [theogony]
+    at: { theogony: "617–643, 820–835" }
+variants:
+  - claim: 荷马颂歌第三十篇《致大地》唱的是另一位：万神之母、万物之母，凡有生者都从她来，也都要回到她那里。颂歌里的她是受祭的神，神谱里她更像一个生育的起点。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "30" }
+  - claim: 《书库》把她的子女次序排得不同，也把「劝提坦动手」写得比神谱直接——那里是她去劝说，不是她暗中安排。
+    refs: [library]
+    at: { library: "1" }
+relations:
+  - { target: uranus, kind: 婚姻, detail: 配偶，生下提坦一族, refs: [theogony] }
+  - { target: titans, kind: 亲缘, detail: 母子, refs: [theogony] }
+  - { target: cyclops, kind: 亲缘, detail: 母子, refs: [theogony] }
+  - { target: hecatoncheires, kind: 亲缘, detail: 母子, refs: [theogony] }
+  - { target: typhon, kind: 亲缘, detail: 与塔尔塔罗斯所生, refs: [theogony] }
+  - { target: kronos, kind: 亲缘, detail: 母子；授以镰刀, refs: [theogony] }
+legacy:
+  - 近代的「盖亚假说」把地球当成一个自我调节的整体，借用的是她的名字；那是一个二十世纪的科学假设，与原典的生育女神无关。

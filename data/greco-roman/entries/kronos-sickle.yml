@@ -1,0 +1,41 @@
+id: kronos-sickle
+pantheon: greco-roman
+entity_type: 器物
+name: 克洛诺斯的金刚镰刀
+name_original: "Adamantine Sickle"
+aliases: [金刚镰刀, 燧石镰刀, 弯镰]
+summary: 盖亚用燧石打的那把弯镰。克洛诺斯用它割下乌拉诺斯，后来宙斯又拿它砍堤丰。
+role:
+  title: "割开天地的那一把"
+  brief: "神谱说它是盖亚亲手打的，材料是灰色的燧石；《书库》叫它「金刚镰刀」。它割出的第一刀生出爱与复仇，后来又砍在堤丰身上。"
+identity:
+  lineage:
+    - { id: primordial, note: 盖亚以燧石打造 }
+  camp:
+    - { id: titan, note: 克洛诺斯执之 }
+  realm:
+    - { id: beyond, note: 无固定所在 }
+narrative:
+  - text: 乌拉诺斯把子女统统藏进地底，盖亚在胸中呻吟；她打出灰色的燧石，做了一把大镰刀，把计划告诉儿子们。众子都不敢应声，只有克洛诺斯开口。
+    refs: [theogony]
+    at: { theogony: "161–182" }
+  - text: 天上降下夜与爱欲，乌拉诺斯伏向盖亚。克洛诺斯从埋伏处伸出左手，右手握住那把长齿镰刀，割下父亲的生殖器抛到身后。落地的血滴生出复仇女神、披甲的巨人与梣树宁芙；抛进海里的那一部分，生出了阿芙罗黛蒂。
+    refs: [theogony]
+    at: { theogony: "176–206" }
+  - text: 《书库》写得更直白：盖亚把「金刚镰刀」交给提坦们，克洛诺斯用它割下父亲的生殖器丢进海里。同一把刀，一个讲材质，一个讲硬度。
+    refs: [library]
+    at: { library: "1" }
+  - text: 这把刀后来还有一次出场：宙斯与堤丰近身相搏，用「金刚镰刀」把他砍倒，一路追到叙利亚的卡西俄斯山。
+    refs: [library]
+    at: { library: "1" }
+variants:
+  - claim: 神谱说刀是「灰色的燧石」，《书库》说「金刚」；两种说法指的是同一种东西——能割开神的硬物。它此后的下落，两书都没有交代。
+    refs: [theogony, library]
+    at: { theogony: "161–182", library: "1" }
+relations:
+  - { target: gaia, kind: 从属, detail: 由其打造并交给克洛诺斯, refs: [theogony] }
+  - { target: kronos, kind: 从属, detail: 其执以割乌拉诺斯, refs: [theogony] }
+  - { target: typhon, kind: 敌对, detail: 宙斯以此镰砍倒他, refs: [library] }
+legacy:
+  - 镰刀（harpe）在希腊图像里是弯背的单刃刀；后世把同类弯刀安到珀尔修斯手上斩美杜莎，也安在克洛诺斯手上。
+  - 「时间老人手持镰刀」的形象是近代才合起来的：镰刀来自萨图恩（即克洛诺斯），沙漏来自另一位手持时光的老人；原典里没有这位老人。

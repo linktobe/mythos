@@ -1,0 +1,37 @@
+id: golden-fleece
+pantheon: greco-roman
+entity_type: 器物
+name: 金羊毛
+name_original: "Golden Fleece"
+aliases: [金羊毛皮]
+summary: 一只金毛公羊的皮。它挂在科尔基斯阿瑞斯林中的橡树上，由一条不睡的龙看守；伊阿宋去取的就是它。
+role:
+  title: "挂在树上的那张皮"
+  brief: "它起先是一头会飞的金毛公羊，驮着两个孩子逃出后母的手；孩子落地后把羊献祭，皮挂进阿瑞斯的林子。此后它只是一件东西，直到有人来取。"
+identity:
+  lineage:
+    - { id: daimon, note: 赫耳墨斯所赠的公羊 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth, note: 科尔基斯 }
+narrative:
+  - text: 涅斐勒把佛里克索斯与赫勒扶上一头公羊。那是赫耳墨斯给她的，毛是金的；公羊驮着两个孩子越过陆与海，赫勒半途坠海而死，那片海因此叫赫勒斯滂。
+    refs: [library]
+    at: { library: "1" }
+  - text: 佛里克索斯到了科尔基斯，把公羊献祭给「逃亡者宙斯」，金羊毛交给国王埃厄忒斯；埃厄忒斯把它钉在阿瑞斯林中的一棵橡树上。
+    refs: [library]
+    at: { library: "1" }
+  - text: 后来佩利阿斯命伊阿宋去取，说那是神谕的条件。羊毛此时挂在科尔基斯的橡树上，由一条不睡的龙看守。
+    refs: [library]
+    at: { library: "1" }
+  - text: 美狄亚用药让龙睡去，取了羊毛，与伊阿宋连夜离岸。整趟远征的叙事到此收束；羊毛本身再没有别的戏份。
+    refs: [library]
+    at: { library: "1" }
+relations:
+  - { target: hermes, kind: 从属, detail: 公羊为其所赠, refs: [library] }
+  - { target: ares, kind: 从属, detail: 悬于其林中的橡树上, refs: [library] }
+  - { target: argonauts, kind: 从属, detail: 远征所求之物, refs: [library] }
+legacy:
+  - 公羊升天成了白羊座；这是星名，与原典的叙事分开。
+  - 「取金羊毛」后来成了「历尽艰险去取一件宝物」的现成说法；羊毛本身没有再变过。

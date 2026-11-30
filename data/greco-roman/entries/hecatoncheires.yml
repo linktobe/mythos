@@ -1,0 +1,43 @@
+id: hecatoncheires
+pantheon: greco-roman
+entity_type: 群体
+name: 百臂巨人
+name_original: "Hecatoncheires"
+aliases: [百手巨人, 赫卡同刻伊瑞斯]
+summary: 乌拉诺斯与盖亚所生的三兄弟，各有百手五十头。提坦之战里，是他们把岩石堆到提坦头上。
+role:
+  title: "一百只手的那三个"
+  brief: "神谱给他们的出生写得很短，给他们的用处写得很长：宙斯把他们从地底放出来，喂他们神食，他们就把手里攒的石头全扔了出去。"
+identity:
+  lineage:
+    - { id: titan, note: 与十二提坦同辈，乌拉诺斯与盖亚所生 }
+  camp:
+    - { id: olympus, note: 提坦之战中助宙斯 }
+  realm:
+    - { id: tartarus, note: 战后为塔尔塔罗斯的看守 }
+narrative:
+  - text: 盖亚与乌拉诺斯生下三个儿子：科托斯、布里阿瑞俄斯、古革斯。各有百臂五十头，「不可近前」；乌拉诺斯一出生就把他们藏进地底，不见天光。
+    refs: [theogony]
+    at: { theogony: "147–163" }
+  - text: 神谱后文补了一句原因：父亲嫉妒他们的力气与身量，才把他们捆起来埋在地底。提坦之战打了十年，胜负不决，宙斯听从盖亚的话，把他们重新带到光里。
+    refs: [theogony]
+    at: { theogony: "617–643" }
+  - text: 他们头一回尝到神食：琼浆与神馔下肚，精气才回来。科托斯回答说，他们本就记着这份恩，愿意站到宙斯一边去打提坦。
+    refs: [theogony]
+    at: { theogony: "644–663" }
+  - text: 战阵上三人冲在最前，掷出的岩石一块压一块，共三百块，把提坦压住，捆了送进塔尔塔罗斯。战后他们留在那里守门；布里阿瑞俄斯还被波赛顿招为女婿，娶了他的女儿库摩波勒亚。
+    refs: [theogony]
+    at: { theogony: "713–735, 815–819" }
+variants:
+  - claim: 《书库》记得更简：乌拉诺斯与盖亚先「生了百臂的三兄弟」，各有百手五十头，名字写作布里阿瑞俄斯、古革斯、科托斯；他们如何被放出来，那里只说是随宙斯一同作战的盟友。
+    refs: [library]
+    at: { library: "1" }
+relations:
+  - { target: gaia, kind: 亲缘, detail: 母子, refs: [theogony] }
+  - { target: uranus, kind: 亲缘, detail: 父子，为其所藏, refs: [theogony] }
+  - { target: zeus, kind: 从属, detail: 受其释放，助其打赢提坦之战, refs: [theogony] }
+  - { target: titans, kind: 敌对, detail: 以岩石压倒, refs: [theogony] }
+  - { target: tartarus, kind: 从属, detail: 战后留守, refs: [theogony] }
+  - { target: poseidon, kind: 亲缘, detail: 布里阿瑞俄斯为其女婿, refs: [theogony] }
+legacy:
+  - 「百臂」成了形容力量与数量的套语；后世常把他们与提坦、与巨人之战里的巨人混为一谈，神谱分得很清楚：他们不属于那两批。

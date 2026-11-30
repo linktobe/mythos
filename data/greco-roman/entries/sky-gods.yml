@@ -1,0 +1,42 @@
+id: sky-gods
+pantheon: greco-roman
+entity_type: 群体
+name: 天空众神
+name_original: "Sky Gods"
+aliases: [天空诸神, 天上的神]
+summary: 管天的一批：天空本身（乌拉诺斯）、上层的光（埃忒耳、日月晨）、风与虹，以及拈阄得天的宙斯。
+role:
+  title: "天上有好几层"
+  brief: "神谱里「天」不是一个位置：先有天空本身，再有上层的光，然后才是宙斯的雷电。本编按「居于天、掌天象」把他们归在一起。"
+identity:
+  lineage:
+    - { id: primordial, note: 乌拉诺斯与埃忒耳一系 }
+    - { id: titan, note: 许佩里翁所生的日月晨 }
+    - { id: olympian, note: 宙斯一系 }
+  camp:
+    - { id: neutral, note: 宙斯为奥林帕斯一方，余者多不论阵营 }
+  realm:
+    - { id: sky }
+narrative:
+  - text: 天空本身是第一位统治者：盖亚生下与他等大的星空，覆盖她全身，是众神稳固的居所；他被克洛诺斯一刀阉下，此后不再出现。
+    refs: [theogony]
+    at: { theogony: "126–138, 176–206" }
+  - text: 神谱把上层的光另排了一路：黑夜与厄瑞玻斯生下埃忒耳与白昼；许佩里翁与忒亚生下赫利俄斯、塞勒涅与厄俄斯——日、月、晨都在天上走。
+    refs: [theogony]
+    at: { theogony: "124–125, 371–374" }
+  - text: 宙斯拈阄分得天空，雷电从他手里落向人间；三兄弟分治之后，他是这一群里唯一还掌权的一位。
+    refs: [theogony, iliad]
+    at: { theogony: "881–885", iliad: "15" }
+  - text: 风与虹也算在这一群：厄俄斯与阿斯特赖俄斯生下西风、北风与南风；伊里斯是众神的信使，来去于天与地之间。
+    refs: [theogony]
+    at: { theogony: "266–269, 378–380" }
+variants:
+  - claim: 「天空众神」不是原典的类目。天空本身、上层的光、天气与风，在神谱里分属不同的生成线；本编按「居于天」归成一类，不代表他们同源。
+    refs: [theogony]
+    at: { theogony: "124–138, 371–380" }
+relations:
+  - { target: gaia, kind: 亲缘, detail: 乌拉诺斯为其独自所生, refs: [theogony] }
+  - { target: uranus, kind: 从属, detail: 天空本身，第一任统治者, refs: [theogony] }
+  - { target: zeus, kind: 从属, detail: 得天空，掌雷电, refs: [theogony] }
+legacy:
+  - 后世把「天神」几乎等同于宙斯；乌拉诺斯、埃忒耳这些名字退到谱系表里，只剩天文学还在用。

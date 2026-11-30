@@ -1,0 +1,36 @@
+id: cornucopia
+pantheon: greco-roman
+entity_type: 器物
+name: 丰饶角
+name_original: "Cornucopia"
+aliases: [丰裕之角, 阿玛尔忒亚之角]
+summary: 盛满果实与谷穗的角，取之不尽；它原本是从河神头上掰下来的一只角。
+role:
+  title: "掰下来的那只角"
+  brief: "《书库》把它的来历写成一场摔跤的赔偿：赫拉克勒斯掰断了河神阿刻罗俄斯的一只角，河神拿另一只角换回去——那只有求必应，想要什么就出什么。"
+identity:
+  lineage:
+    - { id: daimon, note: 河神阿刻罗俄斯之角 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 赫拉克勒斯为得伊阿尼拉与河神阿刻罗俄斯摔跤。河神化作公牛，被赫拉克勒斯掰断一只角。
+    refs: [library]
+    at: { library: "2" }
+  - text: 阿刻罗俄斯用阿玛尔忒亚的角换回了自己那只。据菲瑞居德斯，阿玛尔忒亚的角有求必应，肉与酒都能供给，想要什么就出什么——「丰饶角」的来处就在这里。
+    refs: [library]
+    at: { library: "2" }
+  - text: 阿玛尔忒亚本人，《书库》另一处只说她以羊乳喂养幼年的宙斯；到了这里，她的角成了取之不尽的宝物。两处相隔很远，中间没有解释。
+    refs: [library]
+    at: { library: "1, 2" }
+variants:
+  - claim: 奥维德《变形记》里，这段由阿刻罗俄斯自己讲：断角被宁芙们用花果装满，献给「丰饶」；角从此成了丰足的记号。
+    refs: [metamorphoses]
+    at: { metamorphoses: "9" }
+relations:
+  - { target: achelous, kind: 从属, detail: 其被掰断的那只角, refs: [library] }
+legacy:
+  - 罗马人把它安在福尔图娜手上，后世又安在丰收女神、城市与君主的像上；每一处取的都是「取之不尽」这一层。
+  - 图像里的丰饶角总在溢出：葡萄、麦穗、花与钱币。它从一只赔偿用的角，变成了「富足」的固定符号。

@@ -1,0 +1,35 @@
+id: achelous
+pantheon: greco-roman
+entity_type: 神祇
+name: 阿刻罗俄斯
+name_original: "Achelous"
+aliases: [河神阿刻罗俄斯, 阿刻罗俄斯河]
+summary: 希腊西部那条大河的河神。与赫拉克勒斯摔跤，被掰断一只角；塞壬是他女儿。
+role:
+  title: "掰断角的那位河神"
+  brief: "他在《书库》里只出场两回：一回是给女儿做父亲，一回是跟赫拉克勒斯抢亲。第二回输掉了一只角，那只角后来成了丰饶角。"
+identity:
+  lineage:
+    - { id: daimon, note: 河神 }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth, note: 阿刻罗俄斯河 }
+narrative:
+  - text: 赫拉克勒斯为得伊阿尼拉与阿刻罗俄斯摔跤。河神化作公牛，被赫拉克勒斯掰断一只角；他用阿玛尔忒亚的角换回了自己那只。
+    refs: [library]
+    at: { library: "2" }
+  - text: 他也是一位父亲：塞壬是他的女儿，母亲有两说——墨尔波墨涅，或斯特罗佩。两条谱系在《书库》里各写一次，没有合并。
+    refs: [library]
+    at: { library: "1" }
+  - text: 那只换出去的角，就是「丰饶角」：有求必应，想要什么就出什么。本编另有「丰饶角」一条，这里只说它的来历。
+    refs: [library]
+    at: { library: "2" }
+variants:
+  - claim: 奥维德让他自己讲这段：他先化成蛇，再化成牛，最后被掰断角；宁芙们把断角装满花果，献给「丰饶」。那是罗马人的重述，情节比《书库》细。
+    refs: [metamorphoses]
+    at: { metamorphoses: "9" }
+relations:
+  - { target: sirens, kind: 亲缘, detail: 父女, refs: [library] }
+legacy:
+  - 他名下有一条真实的河：阿刻罗俄斯河从品都斯山流下，在伊奥尼亚海入海，今属希腊西部。河神与河流同名，是这一类神的常态。

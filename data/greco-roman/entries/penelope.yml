@@ -1,0 +1,53 @@
+id: penelope
+pantheon: greco-roman
+entity_type: 英雄
+name: 珀涅罗珀
+name_original: "Penelope"
+aliases: [佩涅洛佩, 潘妮洛碧]
+summary: 奥德修斯之妻，在伊塔卡等了他二十年；白天织、夜里拆，用一块布拖住一群求婚者。
+idiom:
+  name: 珀涅罗珀的织物
+  note: 后人用来指拖延待机的做法
+
+role:
+  title: "一块织不完的布"
+  brief: "荷马把同一块布讲了三遍：求婚者骂、她自述、死去的求婚者在冥界复述。三个人说同一件事，各有各的用处。"
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 她是伊卡里俄斯之女，嫁给伊塔卡王奥德修斯，生下忒勒马科斯。丈夫出征特洛伊，一去二十年；头十年是战争，后十年是他一路漂回来的日子。
+    refs: [odyssey]
+    at: { odyssey: "1" }
+  - text: 第二卷的集会上，求婚者安提诺俄斯把这件事当罪状抖出来：她在房里架起织机，说要给公公拉厄耳忒斯织一件裹尸布，织完再谈改嫁；白天织，夜里就着火把拆线。
+    refs: [odyssey]
+    at: { odyssey: "2" }
+  - text: 第十九卷换成她自己说：她用同一套话对付求婚者，三年没被看破；到第四年，一个知道内情的女仆告了密，他们当场撞见她拆线，她只好把布织完。
+    refs: [odyssey]
+    at: { odyssey: "19" }
+  - text: 计策破了之后，她换了个由头：宣布谁能拉开奥德修斯的弓、一箭穿过十二把斧头，她就嫁给谁。这张弓最后落回奥德修斯自己手里。
+    refs: [odyssey]
+    at: { odyssey: "19、21" }
+  - text: 第二十四卷又讲一遍那块布，说话的是死去的求婚者安菲墨冬——他在冥界向阿伽门农复述这段，把「那块布」当成他们白等三年的证据。
+    refs: [odyssey]
+    at: { odyssey: "24" }
+variants:
+  - claim: 三年，到第四年初被识破——荷马三处都是这个数，没有一处把它说成十年。
+    refs: [odyssey]
+    at: { odyssey: "2、19、24" }
+  - claim: 告密的是谁，三处说法一致：一个知情的女仆。她没有名字，荷马连这一点都不给。
+    refs: [odyssey]
+    at: { odyssey: "2、19、24" }
+  - claim: 布最后织完了：她被撞见之后只能织完。后世把它讲成「永远织不完的活」，取的是比喻义，不是荷马的原话。
+    refs: [odyssey]
+    at: { odyssey: "2、19" }
+relations:
+  - { target: odysseus, kind: 婚姻, detail: 为他拖延求婚者三年, refs: [odyssey] }
+kinship:
+  - { relation: 儿子, name: 忒勒马科斯, name_original: Telemachus, note: 父亲离家时还是婴孩，长大后出门寻父, refs: [odyssey] }
+legacy:
+  - 英语的 Penelope's web（也作 the web of Penelope）指永远做不完的活，或故意拖着不了结的事；to weave Penelope's web 就是这个用法。

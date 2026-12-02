@@ -1,0 +1,56 @@
+id: daedalus
+pantheon: greco-roman
+entity_type: 英雄
+name: 代达洛斯
+name_original: "Daedalus"
+aliases: [代达罗斯]
+summary: 雅典的工匠与建筑师，因杀人流亡克里特，为帕西淮造木牛、为米诺斯造迷宫，最后给自己和儿子造了翅膀。
+idiom:
+  name: 代达洛斯的翅膀
+  note: 后人用来指精巧却藏着险的造物
+
+role:
+  title: "会造东西的那一个"
+  brief: "他一生的事都跟「造出来」有关：木牛、迷宫、翅膀、穿线的蚂蚁。每一件解决一个难题，也把他往更深的麻烦里推一步。"
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 他是雅典人，父亲欧帕拉摩斯。外甥塔洛斯（他姊妹佩尔狄克斯的儿子）跟他学手艺，刚能用锯子锯薄木片，他就怕这孩子日后超过自己，把外甥从卫城上推了下去；案发受审，判了罪，他逃到克里特投米诺斯。
+    refs: [library]
+    at: { library: "3" }
+  - text: 在克里特他替帕西淮造了一头装了轮子的木牛，让她能钻进里面，与波赛顿送来的那头公牛相会；米诺陶洛斯就是这么生下来的。迷宫也是他造的——「曲折回绕，把出去的路藏起来」。
+    refs: [library]
+    at: { library: "3" }
+  - text: 后来他帮了忒修斯（线的主意是他出的），米诺斯把他和儿子伊卡洛斯一起关进迷宫。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 他给自己和儿子各造一副翅膀：把羽毛从短到长排好，中间用蜡粘住，再拿绳子绑在肩上。试飞时他叮嘱儿子：飞低些，海雾会打湿羽毛；也别飞高，太阳会化开蜡。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 儿子没听，越飞越高，蜡化了，人坠进海里。代达洛斯收尸、埋葬，自己一路飞到西西里的卡弥科斯，投奔国王科卡洛斯。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 米诺斯追到西西里，拿着一只螺壳，说谁能把线穿过螺壳就赏他。科卡洛斯把螺壳交给代达洛斯；他把线系在蚂蚁身上，引蚂蚁从螺壳的孔里穿过去。米诺斯一看就知道他藏在这里，随后死在这座岛上。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+variants:
+  - claim: 翅膀的材料，《书库·摘要》只说是羽毛与蜡；奥维德《变形记》卷八写得更细，还添了父子在空中对话的场面，属后世重述。
+    refs: [library-epitome, metamorphoses]
+    at: { library-epitome: "1", metamorphoses: "8" }
+  - claim: 米诺斯怎么死在西西里，摘要写得含糊，只说科卡洛斯的女儿们动的手；后世补成「浴盆里的沸水」，那是另一层。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+relations:
+  - { target: minotaur, kind: 从属, detail: 迷宫为他而造, refs: [library] }
+  - { target: ariadne, kind: 同源, detail: 线的办法是他给的, refs: [library-epitome] }
+  - { target: theseus, kind: 从属, detail: 助他出迷宫, refs: [library-epitome] }
+kinship:
+  - { relation: 儿子, name: 伊卡洛斯, name_original: Icarus, note: 随他飞出克里特，坠海而死, target: icarus, refs: [library-epitome] }
+  - { relation: 外甥, name: 塔洛斯, name_original: Talos, note: 佩尔狄克斯之子，被他从卫城推下, refs: [library] }
+legacy:
+  - 「代达洛斯式的」在西方多指那种精巧到自陷的技艺；他的名字也进了「迷宫」这个词的注解里。

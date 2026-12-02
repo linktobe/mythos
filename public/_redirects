@@ -20,3 +20,23 @@
 # 分栏合并：古希腊罗马的器物并入异兽
 /greco-roman/qi    /greco-roman/shou/   301
 /greco-roman/qi/   /greco-roman/shou/   301
+
+# 分栏撤销：古希腊罗马的典故并入人物
+/greco-roman/diangu    /greco-roman/   301
+/greco-roman/diangu/   /greco-roman/   301
+
+# 典故词条改为人物词条后的旧地址
+/greco-roman/entry/achilles-heel/    /greco-roman/entry/achilles/   301
+/greco-roman/entry/ariadnes-thread/  /greco-roman/entry/ariadne/    301
+/greco-roman/entry/atlas-burden/     /greco-roman/entry/atlas/      301
+/greco-roman/entry/augean-stables/   /greco-roman/entry/augeas/     301
+/greco-roman/entry/daedalus-wings/   /greco-roman/entry/daedalus/   301
+/greco-roman/entry/damocles-sword/   /greco-roman/entry/damocles/   301
+/greco-roman/entry/heracles-choice/  /greco-roman/entry/heracles/   301
+/greco-roman/entry/pandoras-box/     /greco-roman/entry/pandora/    301
+/greco-roman/entry/penelopes-web/    /greco-roman/entry/penelope/   301
+/greco-roman/entry/ship-of-theseus/  /greco-roman/entry/theseus/    301
+/greco-roman/entry/sisyphus-stone/   /greco-roman/entry/sisyphus/   301
+/greco-roman/entry/tantalus-torment/ /greco-roman/entry/tantalus/   301
+/greco-roman/entry/promethean-fire/  /greco-roman/entry/prometheus/ 301
+/greco-roman/entry/zeus-law/         /greco-roman/entry/zeus/       301

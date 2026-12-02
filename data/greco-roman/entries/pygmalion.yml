@@ -1,14 +1,27 @@
 id: pygmalion
 pantheon: greco-roman
-entity_type: 典故
-name: 比马龙的雕像
-name_original: "Pygmalion's statue"
+entity_type: 英雄
+name: 比马龙
+name_original: "Pygmalion"
 aliases: [皮格马利翁, 皮格马利翁效应, 伽拉忒亚]
-summary: 雕刻家爱上自己刻出的女子，神让那尊像活了过来。
+summary: 塞浦路斯的雕刻家，厌恶女人，却爱上自己刻出的象牙女子；爱神让那尊像活了过来。
+idiom:
+  name: 比马龙的雕像
+  note: 后人用来指爱上自己造物的人
+
 role:
   title: "爱上自己刻的东西"
   brief: "这个故事有两个后世：一个讲「爱能使死物有生命」，一个讲「期望会把人塑成那个样子」。后一个与奥维德没有关系，是二十世纪的说法。"
-identity: {}
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth }
+notice:
+  title: 只见于后世重述
+  text: 比马龙不见于荷马、赫西俄德与《书库》，这个故事只有奥维德《变形记》卷十一处来源，属罗马人的重述。按本站体例，整条主干标 T2；叙事全用奥维德，不引原典，也不与原典混写。
 narrative:
   - text: 奥维德《变形记》卷十：塞浦路斯的比马龙厌恶女人，独自过活，却用象牙刻出一个女子，刻得比任何真人都好；刻完之后，他爱上了自己的作品。
     refs: [metamorphoses]
@@ -16,7 +29,10 @@ narrative:
   - text: 他给它穿衣、戴饰、送它小礼物，同它躺在一处；到了爱神的节日，他登上祭坛，只求「赐我一个像那象牙女子的妻子」，没敢说要活的。
     refs: [metamorphoses]
     at: { metamorphoses: "10" }
-  - text: 回家之后，他去吻那尊像，象牙在他手下变软、回温，像蜡受热那样；他再摸，指下有了血脉。爱神成全了这桩婚，后来他们生了一个女儿。
+  - text: 回家之后，他去吻那尊像，象牙在他手下变软、回温，像蜡受热那样；他再摸，指下有了血脉。爱神成全了这桩婚。
+    refs: [metamorphoses]
+    at: { metamorphoses: "10" }
+  - text: 他们后来生了一个女儿帕福斯；塞浦路斯岛上那座以她命名的城，就是从这里来的。
     refs: [metamorphoses]
     at: { metamorphoses: "10" }
 variants:

@@ -1,0 +1,51 @@
+id: ariadne
+pantheon: greco-roman
+entity_type: 英雄
+name: 阿里阿德涅
+name_original: "Ariadne"
+aliases: [阿莉阿德尼]
+summary: 克里特王米诺斯之女，给了忒修斯一条走出迷宫的线，随他私奔，最后在纳克索斯被留下。
+idiom:
+  name: 阿里阿德涅的线
+  note: 后人用来指解开困局的那条线索
+
+role:
+  title: "牵进去，也牵出来"
+  brief: "她给的不是杀死怪物的办法，是出来办法。所以这个说法后来指的是「找到出路的线索」，不是「取胜的办法」。"
+identity:
+  lineage:
+    - { id: mortal, note: 米诺斯与帕西淮之女 }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 她是克里特王米诺斯与帕西淮的女儿，迷宫里的米诺陶洛斯是她同母的兄弟——那怪物是帕西淮与一头公牛所生。
+    refs: [library]
+    at: { library: "3" }
+  - text: 忒修斯到克里特时，她愿意帮他，条件是带她走。她听了代达洛斯的话，给了他一条线。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 忒修斯把线头系在迷宫门上，一路牵着往里走；在最深处找到米诺陶洛斯，赤手把它打死，再顺着线退出来。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 他们连夜上船，先到纳克索斯。狄俄尼索斯在那里爱上了她，把她带走；忒修斯失了伴，悲伤之中忘了把船帆换成白色，他父亲埃勾斯望见黑帆，跳了海。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+variants:
+  - claim: 她的结局古代就有两种：一说狄俄尼索斯娶了她，宙斯赐她不老不死；一说她在纳克索斯被阿尔忒弥斯所杀——后者见于《奥德赛》，是更早的一层。
+    refs: [odyssey, library-epitome]
+    at: { odyssey: "11", library-epitome: "1" }
+  - claim: 线是代达洛斯的主意，不是她自己想的；《书库·摘要》明说是她听了他的话才给。后世多把功劳记在她一人身上。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - claim: 她的冠冕被抛上天成了北冕座，是更晚的天文说法，不见于荷马与《书库》。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+relations:
+  - { target: theseus, kind: 情爱, detail: 给他线，随他出逃，又在纳克索斯被留下, refs: [library-epitome] }
+  - { target: dionysus, kind: 婚姻, detail: 在纳克索斯把她带走, refs: [library-epitome] }
+  - { target: minotaur, kind: 亲缘, detail: 同母的兄弟, refs: [library] }
+  - { target: daedalus, kind: 同源, detail: 线的主意出自他, refs: [library-epitome] }
+legacy:
+  - 现在的软件里有「阿里阿德涅线」这个比喻，专指在一堆岔路里保命的那条退路。

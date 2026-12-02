@@ -1,0 +1,42 @@
+id: icarus
+pantheon: greco-roman
+entity_type: 英雄
+name: 伊卡洛斯
+name_original: "Icarus"
+aliases: [伊卡鲁斯]
+summary: 代达洛斯之子，随父用蜡粘的翅膀逃出克里特，飞得太高，蜡化坠海。
+idiom:
+  name: 伊卡洛斯之翼
+  note: 后人用来指飞得太高而坠落
+
+role:
+  title: "飞得太高的那一个"
+  brief: "古代文本里他只是没听父亲的话；「少年自负」这层意思，是后世一层层加上去的。"
+identity:
+  lineage:
+    - { id: mortal, note: 父为工匠代达洛斯，母为米诺斯的侍女 }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 他是代达洛斯的儿子，母亲是米诺斯的侍女瑙克拉忒。父亲因帮忒修斯出迷宫，被米诺斯连同他一起关进了迷宫。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 代达洛斯用羽毛和蜡给两人各做了一副翅膀，绑在肩上，试飞之后叮嘱他：不要飞低，海雾会打湿羽毛；也不要飞高，太阳会晒化蜡。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 他一上天就不管这些了，越飞越高。蜡一化，羽毛散开，人掉进海里。代达洛斯收了他的尸首，把他埋在那座岛上。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+variants:
+  - claim: 奥维德《变形记》卷八把这段写得更长：牧人、渔人看见他们，以为是过路的神；父亲一边飞一边喊儿子的名字。属后世重述，情节与摘要一致。
+    refs: [metamorphoses]
+    at: { metamorphoses: "8" }
+  - claim: 那片海叫伊卡里亚、岛叫伊卡洛斯岛，是后来按他的名字叫开的；摘要只说父亲把他埋在那里。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+relations:
+  - { target: daedalus, kind: 亲缘, detail: 父子，同飞克里特, refs: [library-epitome] }
+legacy:
+  - 「伊卡洛斯式的」指因飞得太高、忘了限度而坠落；文艺复兴以来是绘画与诗歌里反复出现的母题，代达洛斯反倒常被画在一边。

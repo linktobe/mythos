@@ -1,0 +1,55 @@
+id: achilles
+pantheon: greco-roman
+entity_type: 英雄
+name: 阿基里斯
+name_original: "Achilles"
+aliases: [阿喀琉斯]
+summary: 佩琉斯与忒提斯之子，特洛伊战争中最强的战士；为帕特罗克洛斯之死重返战场，杀了赫克托耳，也把自己的死期提前了。
+idiom:
+  name: 阿基里斯之踵
+  note: 后人用来指任何一处致命的弱点
+
+role:
+  title: "最短的那条路"
+  brief: "他从头就知道有两条命数：安静长寿，或短命而名声不朽。他选了后者，而且从不装出别的样子。"
+identity:
+  lineage:
+    - { id: demigod, note: 父为凡人佩琉斯，母为海中女神忒提斯 }
+  camp:
+    - { id: achaean }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 他是佩琉斯与忒提斯的儿子，带五十条船来特洛伊，那年十五岁；阿伽门农统全军，他做舰队司令。
+    refs: [library-epitome]
+    at: { library-epitome: "3" }
+  - text: 登陆之后他一路杀人：用石头砸死库克诺斯，在阿波罗的神域里杀了特洛伊罗斯，又杀了吕卡翁。战争头九年，希腊人最硬的几仗都有他。
+    refs: [library-epitome]
+    at: { library-epitome: "3" }
+  - text: 荷马的阿基里斯没有刀枪不入这回事。他自己清楚命数：母亲说过，他若上特洛伊战场，就回不来；他照去，宁可短命而名声大。
+    refs: [iliad]
+    at: { iliad: "9" }
+  - text: 全诗开头是他与阿伽门农争一个女俘，他一怒罢战，让希腊人自己去挨打；直到帕特罗克洛斯穿着他的甲胄出战、被赫克托耳杀死，他才回来。
+    refs: [iliad]
+    at: { iliad: "1、16" }
+  - text: 他杀了赫克托耳，把尸首拖在车后绕城；全诗止于赫克托耳的葬礼，没有写他的死。他的死讯在诗外：赫克托耳断气前留了一句——帕里斯与阿波罗会在斯开亚门要你的命。
+    refs: [iliad]
+    at: { iliad: "22、24" }
+  - text: 奥德修斯在冥界见到他的亡魂，他说宁可活在人间做个没有田产的雇工，也不愿在死者中称王。这是荷马给他的最后一句台词。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+variants:
+  - claim: 《书库·摘要》把死落到实处：帕里斯与阿波罗在斯开亚门射中了他的脚踝。这是「脚踝」见于古代叙述的较早一处。
+    refs: [library-epitome]
+    at: { library-epitome: "5" }
+  - claim: 「全身浸过冥河、只有被捏住的脚踝没沾到水」这一层，不在荷马、赫西俄德与《书库》里；它属于更晚的转述，与「脚踝中箭」常被当成一件事讲。
+    refs: [library-epitome]
+    at: { library-epitome: "5" }
+relations:
+  - { target: trojan-war, kind: 从属, detail: 死于此战的最后阶段, refs: [iliad] }
+kinship:
+  - { relation: 母亲, name: 忒提斯, name_original: Thetis, note: 海中女神，预先告诉他两条命数, refs: [iliad] }
+  - { relation: 父亲, name: 佩琉斯, name_original: Peleus, note: 凡人，埃癸那王, refs: [library-epitome] }
+  - { relation: 挚友, name: 帕特罗克洛斯, name_original: Patroclus, note: 穿他的甲胄出战而死，他一怒之下重返战场, refs: [iliad] }
+legacy:
+  - 解剖学上的「阿基里斯腱」（跟腱）就是借这个故事命名的；中文里「阿喀琉斯之踵」多用来指组织或体系里那处致命的薄弱环节。

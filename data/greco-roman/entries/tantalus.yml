@@ -1,0 +1,44 @@
+id: tantalus
+pantheon: greco-roman
+entity_type: 英雄
+name: 坦塔罗斯
+name_original: "Tantalus"
+aliases: [坦塔洛斯]
+summary: 在冥界立在池水与果树之间：想喝的退开，想吃的升高。荷马只写刑罚，不写罪名。
+idiom:
+  name: 坦塔洛斯的折磨
+  note: 后人用来指近在眼前却取不到的折磨
+
+role:
+  title: "够不着的那一下"
+  brief: "惩罚不在痛，在差一点：水和果子都只差一寸。荷马写的不是刑罚的强度，是距离的残忍。"
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: underworld, note: 受罚处 }
+narrative:
+  - text: 奥德修斯见他在池里站着：水到下巴，渴了便俯身去喝，水一沾唇就渗进土里，脚边只剩一片干黑的地。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+  - text: 头顶的果树挂着梨、石榴、苹果、无花果与橄榄，人要伸手，风就把枝条推上去，推到够不着的地方。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+  - text: 荷马没有写他的罪名。他的儿子珀罗普斯另有一段更黑的故事：被父亲杀了煮成宴席端给众神，众神察觉，只有得墨忒耳误食了一块肩肉；珀罗普斯复活后，肩头补上的是一块象牙。
+    refs: [library-epitome]
+    at: { library-epitome: "2" }
+variants:
+  - claim: 《书库·摘要》给的理由是两条：把众神的秘仪泄露给凡人，以及想把神食分给同伴——不是「煮儿子」。煮子一事在那一段里属于珀罗普斯的由来，不是判词。
+    refs: [library-epitome]
+    at: { library-epitome: "2" }
+  - claim: 刑罚的形态也有两说：荷马是水与果树，摘要里头顶还悬着一块石头。后世常把两说混成一句「悬石之下，水退果升」。
+    refs: [odyssey, library-epitome]
+    at: { odyssey: "11", library-epitome: "2" }
+relations:
+  - { target: underworld, kind: 从属, detail: 在冥界受罚, refs: [odyssey] }
+kinship:
+  - { relation: 儿子, name: 珀罗普斯, name_original: Pelops, note: 被父亲煮了端上神宴，复活后肩头是一块象牙, refs: [library-epitome] }
+legacy:
+  - 英语 tantalize（吊胃口）就从他这名字来；中文里「坦塔洛斯式的」接近「可望而不可即」。

@@ -123,20 +123,15 @@
   graph_center: zeus
   sections:
     - key: entry
-      label: 神祇
-      desc: 奥林帕斯与更早的一代
+      label: 神祇与英雄
+      desc: 奥林帕斯、更早的一代与人间行动者
       route: ''
-      types: [神祇, 泰坦, 宁芙]
+      types: [神祇, 泰坦, 宁芙, 英雄]
     - key: beast
       label: 异兽与器物
       desc: 神与人之外的生民，兵刃、宝器与神物
       route: shou
       types: [异兽, 器物]
-    - key: allusion
-      label: 典故
-      desc: 神话在后来语言里留下的说法
-      route: diangu
-      types: [典故, 英雄]
     - key: group
       label: 群体
       desc: 神的集团与谱系
@@ -153,9 +148,8 @@
       route: shi
       types: [事件]
   order:
-    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, hecatoncheires, kronos, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous]
+    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, hecatoncheires, kronos, atlas, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous, circe, psyche, odysseus, achilles, ariadne, cassandra, daedalus, icarus, theseus, heracles, augeas, damocles, pandora, penelope, pygmalion, sisyphus, tantalus, narcissus]
     beast: [typhon, echidna, medusa, cyclops, cerberus, hydra, chimera, sphinx, sirens, minotaur, kronos-sickle, asclepius-staff, golden-fleece, cornucopia]
-    allusion: [achilles-heel, pandoras-box, promethean-fire, atlas-burden, sisyphus-stone, tantalus-torment, augean-stables, ariadnes-thread, daedalus-wings, narcissus, cassandra, pygmalion, heracles-choice, damocles-sword, ship-of-theseus, odysseus, zeus-law, penelopes-web]
     group: [primordials, titans, dodekatheon, moirai, underworld-gods, sea-gods, sky-gods]
     place: [olympus, tartarus, underworld, elysium, styx, acheron]
     event: [titanomachy, gigantomachy, deucalion-flood, argonauts, seven-against-thebes, trojan-war]

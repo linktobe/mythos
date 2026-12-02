@@ -1,0 +1,47 @@
+id: atlas
+pantheon: greco-roman
+entity_type: 泰坦
+name: 阿特拉斯
+name_original: "Atlas"
+aliases: [擎天者]
+summary: 伊阿珀托斯之子，泰坦战后被罚以头肩顶住广天，立在大地西端。
+idiom:
+  name: 阿特拉斯扛天
+  note: 后人用来指长期压在肩上的重担
+
+role:
+  title: "被罚撑住天的那一个"
+  brief: "他不是在举石头，是在撑天。罗马人把他认成北非的一座山，地图集又借了他的名字——一条很长的误解链。"
+identity:
+  lineage:
+    - { id: titan }
+  camp:
+    - { id: titan }
+  realm:
+    - { id: earth, note: 大地西端 }
+narrative:
+  - text: 神谱把他排在伊阿珀托斯与克吕墨涅的儿子里，与普罗米修斯、厄庇墨透斯、墨诺提俄斯同支。兄弟里只有他被留下一条活路：以不屈的头与手托住广天。
+    refs: [theogony]
+    at: { theogony: "507–543" }
+  - text: 罚他立在什么地方，神谱写得很具体：大地尽头、清音的赫斯珀里得斯姊妹前面。金苹果园就在那一带，后来赫拉克勒斯来取苹果，先替他把天扛了一阵。
+    refs: [theogony, library]
+    at: { theogony: "507–543", library: "2" }
+  - text: 荷马的写法不同：他在海上独自撑着高高的柱子，把天与地分开。奥德修斯在海上望见的那一带，就被说成是他的所在。
+    refs: [odyssey]
+    at: { odyssey: "1" }
+  - text: 他不是只站在那里。神谱说他与普勒俄涅生了普勒阿得斯七姊妹；迈亚为他生荷米斯；荷马让卡吕普索报出父名，也是他。
+    refs: [theogony, odyssey]
+    at: { theogony: "938–939", odyssey: "1" }
+variants:
+  - claim: 他扛的是天还是「撑天的柱子」，两处说法不同：神谱是天，荷马是柱子。后世多半只取「擎天」这一个形象。
+    refs: [theogony, odyssey]
+    at: { theogony: "507–543", odyssey: "1" }
+relations:
+  - { target: titanomachy, kind: 从属, detail: 泰坦一方的战败者之一, refs: [theogony] }
+  - { target: prometheus, kind: 亲缘, detail: 同父同母的兄弟, refs: [theogony] }
+  - { target: hermes, kind: 亲缘, detail: 迈亚之子，他的外孙, refs: [theogony] }
+kinship:
+  - { relation: 女儿, name: 迈亚, name_original: Maia, note: 普勒阿得斯之一，荷米斯之母, refs: [theogony] }
+  - { relation: 女儿, name: 卡吕普索, name_original: Calypso, note: 荷马说她「心思歹毒」，把奥德修斯留在岛上七年, refs: [odyssey] }
+legacy:
+  - 十六世纪的地图集（atlas）以他命名，此后「阿特拉斯」在多数语言里就是地图册的意思；与扛天这一层已经没有关系。

@@ -1,15 +1,28 @@
 id: cassandra
 pantheon: greco-roman
-entity_type: 典故
-name: 卡珊德拉的预言
-name_original: "Cassandra's prophecy"
-aliases: [卡珊德拉, 没人相信的预言]
-summary: 能看见要来的事，说出去却没有人信。
+entity_type: 英雄
+name: 卡珊德拉
+name_original: "Cassandra"
+aliases: [卡桑德拉]
+summary: 特洛伊王普里阿摩斯之女，能看见要来的事，说出去却没有人信。
+idiom:
+  name: 卡珊德拉的预言
+  note: 后人用来指无人肯信的预警
+
 role:
   title: "说对了也没用"
   brief: "这个说法的关键在于它不是「能力不足」，而是「能力被削掉了一半」：预言还在，取信的力量没有了。"
-identity: {}
+identity:
+  lineage:
+    - { id: mortal, note: 普里阿摩斯与赫卡柏之女 }
+  camp:
+    - { id: trojan }
+  realm:
+    - { id: earth }
 narrative:
+  - text: 她是普里阿摩斯与赫卡柏的女儿。木马拖进城的那一夜，是她第一个看见父亲的车驾从平原上回来，把消息喊遍全城。
+    refs: [iliad]
+    at: { iliad: "24" }
   - text: 阿波罗想求她的欢心，许她学会预言之术。她学了本事，却不肯履约；阿波罗于是收回了另一件东西——她的预言从此没有取信于人的力量。
     refs: [library]
     at: { library: "3" }
@@ -19,15 +32,22 @@ narrative:
   - text: 城破时，小埃阿斯在雅典娜的神像前侵犯了她；后世说那尊神像从此朝着天，是不忍看。
     refs: [library-epitome]
     at: { library-epitome: "5" }
+  - text: 分俘时她归了阿伽门农。他带着她回迈锡尼，随即与之一同被埃癸斯托斯和克吕泰涅斯特拉杀死。
+    refs: [library-epitome]
+    at: { library-epitome: "6" }
 variants:
   - claim: 「预言无人信」的机制，《书库》讲得很干脆：不是她说不清，是神把「说服力」单独拿走了。这一层在后世常被简化成「她总是说真话而没人听」。
     refs: [library]
     at: { library: "3" }
-  - claim: 她被阿伽门农带回、随后与他一并被杀，这一线不见于《书库》的摘要，属另一部传统（悲剧与后世史话）。
-    refs: [library-epitome]
-    at: { library-epitome: "5" }
+  - claim: 「蛇舔她的耳朵、从此听得见未来」是更晚的补笔，不见于《书库》与荷马。
+    refs: [library]
+    at: { library: "3" }
 relations:
   - { target: apollo, kind: 敌对, detail: 术从他来，取信之力也由他拿去, refs: [library] }
   - { target: trojan-war, kind: 从属, detail: 她的警告应在此役收场上, refs: [library-epitome] }
+kinship:
+  - { relation: 父亲, name: 普里阿摩斯, name_original: Priam, note: 特洛伊末代王, refs: [iliad] }
+  - { relation: 母亲, name: 赫卡柏, name_original: Hecuba, note: 城破后被分给奥德修斯, refs: [library-epitome] }
+  - { relation: 兄弟, name: 赫勒诺斯, name_original: Helenus, note: 同有预言之力，一说她这门本事是从他那里学来, refs: [library-epitome] }
 legacy:
   - 现代把「卡珊德拉式的」用于指那种被证实了也没人肯听的判断；金融、医学与情报写作里用得最多。

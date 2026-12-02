@@ -1,0 +1,48 @@
+id: pandora
+pantheon: greco-roman
+entity_type: 英雄
+name: 潘朵拉
+name_original: "Pandora"
+aliases: [潘多拉, 潘朵拉魔盒]
+summary: 众神奉宙斯之命用土造出的第一个女人，众神各赠一样，带着一只大罐来到人间。
+idiom:
+  name: 潘朵拉的盒子
+  note: 后人用来指一开就收不回的祸端
+
+role:
+  title: "打开的是一只罐子"
+  brief: "原典里它不是盒子，是一只大罐。罐里装的也不止是祸——最后一件留在罐底的，是希望。"
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: neutral }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 赫西俄德写宙斯如何回敬普罗米修斯的盗火：他命赫菲斯托斯用土和水造出一个女子，雅典娜替她系带整装，美惠女神与劝诱女神给她戴上金饰，荷米斯给了她一颗不知羞的心与一套谎话。
+    refs: [theogony, works-days]
+    at: { theogony: "570–593", works-days: "60–82" }
+  - text: 众神各出一份礼，所以叫她潘朵拉——「众神之赠」。荷米斯把她送到厄庇墨透斯那里；普罗米修斯叮嘱过弟弟不要收宙斯的礼，厄庇墨透斯没听，收下了，等明白过来已经晚了。
+    refs: [works-days]
+    at: { works-days: "83–89" }
+  - text: 她揭开大罐的盖子，罐里的东西四散而去——疾病、劳苦与种种祸患从此落在地上；只有一样留在罐口底下没有飞走，那就是希望。
+    refs: [works-days]
+    at: { works-days: "90–105" }
+  - text: 神谱的写法更冷：这一族「女人的种族」本身就是代价，故事讲到「谁娶了她们，谁就得养活一张不事生产的嘴」为止，不写罐子。
+    refs: [theogony]
+    at: { theogony: "590–612" }
+variants:
+  - claim: 「盒子」是后世的误译：希腊语是 pithos（大罐），文艺复兴时被译成 pyxis（小盒），从此定型。看古代的瓶画，画的都是一只大罐。
+    refs: [works-days]
+    at: { works-days: "90–105" }
+  - claim: 罐里有没有「希望」，两说都有：一说希望留下是好事，一说留下才是真正的惩罚——人连指望都被扣住了。赫西俄德自己没有解释。
+    refs: [works-days]
+    at: { works-days: "90–105" }
+relations:
+  - { target: zeus, kind: 从属, detail: 遣她下界以为报复, refs: [works-days] }
+  - { target: hephaestus, kind: 从属, detail: 受命以土造其形, refs: [theogony] }
+kinship:
+  - { relation: 丈夫, name: 厄庇墨透斯, name_original: Epimetheus, note: 不听兄长告诫，收下了这份礼, refs: [works-days] }
+legacy:
+  - 中文多作「潘多拉魔盒」，意思固定为「一打开就收不回去的祸端」。

@@ -1,0 +1,56 @@
+id: heracles
+pantheon: greco-roman
+entity_type: 英雄
+name: 海克力斯
+name_original: "Heracles"
+aliases: [赫拉克勒斯, 赫丘利]
+summary: 宙斯与阿尔克墨涅之子，一生替人除害：十二件苦役、怪物与暴君；死后升上奥林帕斯。
+idiom:
+  name: 海克力斯的选择
+  note: 后人用来指在两条路之间的抉择
+
+role:
+  title: "力气最大的那一个"
+  brief: "他的故事几乎全是「替人清除某样东西」：狮子、蛇、牛圈、马、狗。力气是他唯一的手段，也是他所有麻烦的来源。"
+identity:
+  lineage:
+    - { id: demigod, note: 父为宙斯，母为凡人阿尔克墨涅 }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth, note: 死后升奥林帕斯 }
+narrative:
+  - text: 他是宙斯与阿尔克墨涅的儿子，名义上的父亲是安菲特律翁。赫拉从他一出生就与他为敌：他还是婴孩时，两条蛇爬进摇篮，被他一手一条掐死。
+    refs: [theogony, library]
+    at: { theogony: "943–944", library: "2" }
+  - text: 成年后他替提任斯王欧律斯透斯做十二件苦役：涅墨亚的狮子、勒耳那的九头蛇、刻律涅亚的鹿、厄律曼托斯的野猪、奥吉亚斯的牛圈、斯廷法利斯湖的鸟、克里特的公牛、狄俄墨得斯的马、希波吕忒的腰带、革律翁的牛群、赫斯珀里得斯的金苹果、冥界的刻耳柏洛斯。
+    refs: [library]
+    at: { library: "2" }
+  - text: 取金苹果那一趟，他先替阿特拉斯扛了一阵天，让阿特拉斯去园里摘；阿特拉斯摘回来却不肯再接回去，他只好哄对方先接一下，才把担子卸掉走人。
+    refs: [library]
+    at: { library: "2" }
+  - text: 他的死来得荒唐：妻子得伊阿尼拉听信谎言，把浸过毒血的衣袍送给他，他穿上后皮肉被烧，痛得受不了，在俄塔山上堆柴自焚。
+    refs: [library]
+    at: { library: "2" }
+  - text: 神谱给了他一个神性的收场：苦役做完之后，他娶了赫柏，住在奥林帕斯，不再老去。
+    refs: [theogony]
+    at: { theogony: "950–955" }
+variants:
+  - claim: 「少年时在岔路口选择德性而非享乐」那一则不出自史诗：荷马与赫西俄德都没写过。它出自公元前四世纪色诺芬记下的一篇讲辞，是哲人的寓言。
+    refs: [xenophon]
+    at: { xenophon: "2" }
+  - claim: 十二件苦役的名目与次序各家略有出入；欧律斯透斯起初不认奥吉亚斯牛圈那一件，因为海克力斯是收了报酬去做的。
+    refs: [library]
+    at: { library: "2" }
+relations:
+  - { target: zeus, kind: 亲缘, detail: 父子, refs: [theogony] }
+  - { target: hera, kind: 敌对, detail: 自出生起与他为敌, refs: [library] }
+  - { target: atlas, kind: 亲缘, detail: 替他扛天取苹果, refs: [library] }
+  - { target: augeas, kind: 敌对, detail: 清完牛圈不给报酬，后来被他杀了, refs: [library] }
+kinship:
+  - { relation: 母亲, name: 阿尔克墨涅, name_original: Alcmene, note: 安菲特律翁之妻，宙斯化作她丈夫的样子来找她, refs: [theogony] }
+  - { relation: 妻子, name: 得伊阿尼拉, name_original: Deianira, note: 误送毒衣，间接害死他, refs: [library] }
+  - { relation: 妻子, name: 赫柏, name_original: Hebe, note: 升神后所娶，青春女神, refs: [theogony] }
+legacy:
+  - 「海克力斯的选择」成了固定说法，指在好走的路与值得的路之间选后者；文艺复兴的寓意画反复画这个场面。
+  - 英语 Herculean 指艰巨得需要大力士的活；「赫拉克勒斯式」在中文里多指以蛮力解决麻烦。

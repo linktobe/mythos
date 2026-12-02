@@ -1,0 +1,56 @@
+id: theseus
+pantheon: greco-roman
+entity_type: 英雄
+name: 忒修斯
+name_original: "Theseus"
+aliases: [提修斯]
+summary: 雅典王埃勾斯之子，从特洛曾一路除害走到雅典，入迷宫杀了米诺陶洛斯，后来做了雅典的王。
+idiom:
+  name: 忒修斯之船
+  note: 后人用来指换尽零件之后是否还是原物
+
+role:
+  title: "一路打过去的那一个"
+  brief: "他的少年是一串同型的功业：每遇一个拦路的强人，就用那人对待别人的办法对待他。到了克里特，才第一次要靠别人给的一条线。"
+identity:
+  lineage:
+    - { id: mortal, note: 父为埃勾斯，一说波赛顿也是他的父亲 }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 他是雅典王埃勾斯与特洛曾的埃特拉的儿子。埃勾斯回雅典前把剑与鞋压在一块巨石下，说儿子若长得能搬动石头，就取了这两样来找他。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 他搬开石头取了剑鞋，却不走海路，一路从陆上走去雅典，把沿途的强人逐个除掉：用大棒打人的珀里斐忒斯、扳弯松树的西尼斯、把人摔进海里的斯喀戎、让人躺铁床的普罗克鲁斯忒斯。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 到了雅典，美狄亚（那时已嫁给埃勾斯）劝埃勾斯把他当奸细毒死；献酒时埃勾斯认出那把剑，把杯子打翻，父子才相认。随后他又去马拉松捉了那头为害的公牛。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 克里特征贡品时，他自请随船同去。米诺斯的女儿阿里阿德涅给了他一条线，他把线头系在门上，走到迷宫深处赤手打死米诺陶洛斯，再顺线出来。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 回程他忘了把船帆换成白色，守在崖上的埃勾斯望见黑帆，以为儿子已死，跳海自尽；那片海从此叫爱琴海。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - text: 他继位后把阿提卡的村镇并成一个城邦，定下城邦的节庆与政制；晚年被政敌赶出雅典，死在斯库洛斯岛上。
+    refs: [plutarch-theseus, library-epitome]
+    at: { plutarch-theseus: "24", library-epitome: "1" }
+variants:
+  - claim: 他的父亲有两个说法：埃勾斯，或波赛顿——埃特拉一夜之间与两者都有往来。荷马一路只称他「埃勾斯之子」。
+    refs: [library-epitome]
+    at: { library-epitome: "1" }
+  - claim: 「忒修斯之船」：雅典人一直留着他从克里特回来的那条三十桨船，朽一块板换一块，修到德米特里乌斯·法勒柔斯时还在。普鲁塔克只是顺笔记下这件事，用它谈「同一性」的是后来的哲学家。
+    refs: [plutarch-theseus]
+    at: { plutarch-theseus: "23" }
+relations:
+  - { target: ariadne, kind: 情爱, detail: 靠她的线出迷宫，又在纳克索斯把她留下, refs: [library-epitome] }
+  - { target: minotaur, kind: 敌对, detail: 在迷宫深处赤手打死, refs: [library-epitome] }
+  - { target: daedalus, kind: 从属, detail: 线的主意出自代达洛斯, refs: [library-epitome] }
+kinship:
+  - { relation: 父亲, name: 埃勾斯, name_original: Aegeus, note: 望见黑帆跳海，爱琴海因他得名, refs: [library-epitome] }
+  - { relation: 儿子, name: 希波吕托斯, name_original: Hippolytus, note: 与希波吕忒所生，被继母诬告而死, refs: [library-epitome] }
+legacy:
+  - 雅典人把他当作城邦的立国者来祭祀；「忒修斯之船」则成了谈身份与连续性的通用例子，与那位英雄的关系只剩一条船。

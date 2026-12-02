@@ -1,0 +1,42 @@
+id: sisyphus
+pantheon: greco-roman
+entity_type: 英雄
+name: 西西弗斯
+name_original: "Sisyphus"
+aliases: [薛西弗斯, 西绪福斯]
+summary: 埃俄罗斯之子，厄菲拉（科林斯）的王，世间最狡诈的人；死后在冥界推石上山，到顶即滚落。
+idiom:
+  name: 西西弗斯之石
+  note: 后人用来指徒劳无功的重复
+
+role:
+  title: "推上去，滚下来"
+  brief: "惩罚的设计很讲究：力气全用在了推的时候，成就却在到顶那一下归零。荷马只用了几行写完它。"
+identity:
+  lineage:
+    - { id: mortal }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: underworld, note: 受罚处 }
+narrative:
+  - text: 荷马在《伊利亚特》里借格劳科斯之口交代他的家世：厄菲拉城，西西弗斯住在那里，是世间最狡诈的人，埃俄罗斯之子。
+    refs: [iliad]
+    at: { iliad: "6" }
+  - text: 奥德修斯在冥界见到他：西西弗斯双手撑住巨石，脚蹬手推，把石头往山上顶；快到山顶时，那股力量反过来，石头又滚回平地。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+  - text: 他只得再从底下推起，浑身是汗、头上扬尘。荷马没有交代他为什么受罚，只写这场劳作的往复。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+variants:
+  - claim: 他因何受罚，荷马没有说；后世补的理由不止一种，最通行的一条是他在冥界泄露了宙斯的秘密。哪一种都不是荷马的话。
+    refs: [odyssey]
+    at: { odyssey: "11" }
+  - claim: 「最狡诈」这层在荷马那里是定评，不是罪名：他骗过死神、把冥王锁起来的那些情节，都属更晚的叙述。
+    refs: [iliad]
+    at: { iliad: "6" }
+relations:
+  - { target: underworld, kind: 从属, detail: 在冥界受罚, refs: [odyssey] }
+legacy:
+  - 「西西弗斯式的」成了固定说法，指那种永无尽头又徒劳无功的重复劳动；加缪一九四二年的《西西弗斯神话》把它翻成了「应当想象西西弗斯是幸福的」。

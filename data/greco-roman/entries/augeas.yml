@@ -1,0 +1,44 @@
+id: augeas
+pantheon: greco-roman
+entity_type: 英雄
+name: 奥吉亚斯
+name_original: "Augeas"
+aliases: [奥革阿斯]
+summary: 厄利斯王，牛圈三十年没清过；允诺海克力斯十分之一牛群，事成反悔，招来一场战争。
+idiom:
+  name: 奥吉亚斯的牛圈
+  note: 后人用来指积久难清的烂摊子
+
+role:
+  title: "清了三十年积粪的那一栏"
+  brief: "他在这故事里的作用只有一个：赖账。牛圈不是他扫的，麻烦却是他自己招的。"
+identity:
+  lineage:
+    - { id: mortal, note: 一说为赫利俄斯之子 }
+  camp:
+    - { id: mortal }
+  realm:
+    - { id: earth }
+narrative:
+  - text: 他是厄利斯的王，有子菲琉斯；一说他是赫利俄斯的儿子，一说父亲是厄利斯或波赛顿。牛圈里的粪积了三十年，没人清得动。
+    refs: [library]
+    at: { library: "2" }
+  - text: 海克力斯找上门，说一天之内就能清完，条件是十分之一的牛群。奥吉亚斯不信，但还是答应了，并让儿子菲琉斯做见证。
+    refs: [library]
+    at: { library: "2" }
+  - text: 海克力斯在牛圈的墙基上开了口子，又把附近的河引进来，水从一头灌进、另一头流出，一天冲得干干净净。
+    refs: [library]
+    at: { library: "2" }
+  - text: 事成之后奥吉亚斯才知道是欧律斯透斯的命令，便不认账，把海克力斯和替人说话的菲琉斯一起赶了出去。多年后海克力斯兴兵来打，杀了奥吉亚斯，把王位给了菲琉斯。
+    refs: [library]
+    at: { library: "2" }
+variants:
+  - claim: 这一件苦役当时不算数：欧律斯透斯说海克力斯是收了报酬去做的，不能算在十二件里。所以「十二件」的数目后来才有第十三件补上之说。
+    refs: [library]
+    at: { library: "2" }
+relations:
+  - { target: heracles, kind: 敌对, detail: 赖账不付，后来被他杀了, refs: [library] }
+kinship:
+  - { relation: 儿子, name: 菲琉斯, name_original: Phyleus, note: 替海克力斯作证，被父亲赶走，后来得到王位, refs: [library] }
+legacy:
+  - 「奥吉亚斯的牛圈」指积久难返的烂摊子；「清扫奥吉亚斯的牛圈」常用来比喻一次彻底的整顿。

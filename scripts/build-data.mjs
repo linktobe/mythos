@@ -134,6 +134,12 @@ function makeEntrySchema(p) {
       name: z.string().min(1),
       name_original: z.string().min(1),
       aliases: z.array(z.string()).default([]),
+      idiom: z
+        .object({
+          name: z.string().min(2),
+          note: z.string().min(4).optional(),
+        })
+        .optional(),
       summary: z.string().min(1),
       role: z.object({ title: z.string().min(2), brief: z.string().min(10) }),
       // 罗马对应：希腊神祇在罗马神话里的那一版。合体系并收，不单列词条。
@@ -247,7 +253,7 @@ const SYMMETRIC = new Set(['亲缘', '血盟', '婚姻', '敌对', '宿命', '�
 
 const systems = [];
 const searchIndex = [];
-const totals = { entries: 0, relations: 0, sources: 0, sourcesUsed: 0, paragraphs: 0, paraT0: 0, paraT1Only: 0, entriesT1Only: 0, t2sources: 0, t3sources: 0 };
+const totals = { entries: 0, relations: 0, sources: 0, sourcesUsed: 0, paragraphs: 0, paraT0: 0, paraT1Only: 0, paraT2Only: 0, entriesT1Only: 0, t2sources: 0, t3sources: 0 };
 
 for (const p of pantheons) {
   if (p.status !== 'live') continue;
@@ -389,7 +395,12 @@ for (const p of pantheons) {
       }
     };
     // 典故类的来源本就多半在后世——皮格马利翁只见于奥维德——故放开到 T2。
-    const narrativeTiers = e.entity_type === '典故' ? ['T0', 'T1', 'T2'] : ['T0', 'T1'];
+    // 另允许「整条只见于后世重述」的词条（如普赛克只见于阿普列尤斯）：叙事全用 T2，
+    // 但不得与 T0、T1 混写；这类词条的页首标作「主干 T2」。
+    const narrRefs = e.narrative.flatMap((n) => n.refs);
+    const t2OnlyNarrative = narrRefs.length > 0 && narrRefs.every((id) => sourceIndex.get(id)?.tier === 'T2');
+    const narrativeTiers =
+      e.entity_type === '典故' ? ['T0', 'T1', 'T2'] : t2OnlyNarrative ? ['T2'] : ['T0', 'T1'];
     e.narrative.forEach((n, i) => {
       checkRefs(`${p.id}/${e.id}: narrative[${i}]`, n.refs, narrativeTiers);
       checkAt(`${p.id}/${e.id}: narrative[${i}]`, n);
@@ -483,6 +494,7 @@ for (const p of pantheons) {
     paragraphs: paragraphs.length,
     paraT0: paragraphs.filter((n) => n.refs.some((r) => tierOf(r) === 'T0')).length,
     paraT1Only: paragraphs.filter((n) => n.refs.every((r) => tierOf(r) === 'T1')).length,
+    paraT2Only: paragraphs.filter((n) => n.refs.every((r) => tierOf(r) === 'T2')).length,
     entriesT1Only: entries.filter((e) => e.narrative.every((n) => n.refs.every((r) => tierOf(r) === 'T1')))
       .length,
     t2sources: sources.filter((s) => s.tier === 'T2').length,
@@ -498,6 +510,7 @@ for (const p of pantheons) {
   totals.paragraphs += counts.paragraphs;
   totals.paraT0 += counts.paraT0;
   totals.paraT1Only += counts.paraT1Only;
+  totals.paraT2Only += counts.paraT2Only;
   totals.entriesT1Only += counts.entriesT1Only;
   totals.t2sources += counts.t2sources;
   totals.t3sources += counts.t3sources;
@@ -510,7 +523,7 @@ for (const p of pantheons) {
       pantheon_zh: p.zh,
       name: e.name,
       name_original: e.name_original,
-      aliases: [...e.aliases, ...(e.counterpart ? [e.counterpart.name] : [])],
+      aliases: [...e.aliases, ...(e.counterpart ? [e.counterpart.name] : []), ...(e.idiom ? [e.idiom.name] : [])],
       entity_type: e.entity_type,
       url: `/${p.id}/entry/${e.id}/`,
     });

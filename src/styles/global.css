@@ -90,6 +90,17 @@ p { margin: 0 0 14px; }
 .cp-original { color: var(--muted); font-size: 12.5px; font-style: italic; }
 .cp-note { color: var(--muted); font-size: 13px; }
 .aliases .original { font-style: italic; color: var(--ink-soft); letter-spacing: .02em; }
+/* 典故：这一位在语言里留下的固定说法 */
+.idiom {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px;
+  margin: 4px 0 0; font-size: 14px; color: var(--ink-soft);
+}
+.idiom-label {
+  font-size: 11px; letter-spacing: .2em; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 3px; padding: 1px 6px;
+}
+.idiom-name { font-family: var(--serif); font-size: 15px; letter-spacing: .04em; color: var(--ink); }
+.idiom-note { color: var(--muted); font-size: 13px; }
 .summary {
   font-family: var(--serif); font-size: 19px; color: var(--ink-soft);
   border-left: 2px solid var(--accent); padding-left: 16px; margin: 20px 0 0;

@@ -169,6 +169,13 @@ const crumbs = [
           {entry.counterpart.note && <span class="cp-note">{entry.counterpart.note}</span>}
         </p>
       )}
+      {entry.idiom && (
+        <p class="idiom">
+          <span class="idiom-label">典故</span>
+          <span class="idiom-name">{entry.idiom.name}</span>
+          {entry.idiom.note && <span class="idiom-note">{entry.idiom.note}</span>}
+        </p>
+      )}
       <p class="summary">{entry.summary}</p>
 
       <div class="role reveal">

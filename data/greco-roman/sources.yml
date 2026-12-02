@@ -216,6 +216,19 @@
   url: https://www.theoi.com/Text/VirgilAeneid6.html
   note: 十二卷史诗，前六卷仿《奥德赛》，后六卷仿《伊利亚特》，把希腊神话接成罗马的建国史。第六卷写冥界，是卡戎与亡魂渡河最主要的古代文本。
 
+- id: apuleius
+  pantheon: greco-roman
+  tier: T2
+  title: 变形记
+  original: Metamorphōsēs
+  work: 阿普列尤斯
+  work_original: Apuleius, Metamorphoses (Asinus aureus)
+  date: 约公元 2 世纪
+  lang: 拉丁语
+  unit: 卷
+  url: https://www.thelatinlibrary.com/apuleius.html
+  note: 罗马小说，十一卷，又名《金驴记》。丘比特与普赛克的故事见卷四至卷六，是这则故事现存唯一的完整古代文本。
+
 - id: orphic-fragments
   pantheon: greco-roman
   tier: T1

@@ -148,7 +148,7 @@
       route: shi
       types: [事件]
   order:
-    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, hecatoncheires, kronos, atlas, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous, circe, psyche, odysseus, achilles, ariadne, cassandra, daedalus, icarus, theseus, heracles, augeas, damocles, pandora, penelope, pygmalion, sisyphus, tantalus, narcissus]
+    entry: [zeus, hera, poseidon, demeter, hades, persephone, athena, apollo, artemis, ares, aphrodite, hephaestus, hermes, hestia, dionysus, chaos, gaia, uranus, hecatoncheires, kronos, atlas, helios, nyx, erebus, chronos, hekate, prometheus, thanatos, hypnos, eris, nemesis, moros, charon, echo, asclepius, achelous, circe, psyche, odysseus, achilles, ariadne, cassandra, daedalus, icarus, theseus, heracles, augeas, damocles, pandora, penelope, pygmalion, sisyphus, tantalus, narcissus]
     beast: [typhon, echidna, medusa, cyclops, cerberus, hydra, chimera, sphinx, sirens, minotaur, kronos-sickle, asclepius-staff, golden-fleece, cornucopia]
     group: [primordials, titans, dodekatheon, moirai, underworld-gods, sea-gods, sky-gods]
     place: [olympus, tartarus, underworld, elysium, styx, acheron]

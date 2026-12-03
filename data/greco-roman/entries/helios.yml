@@ -1,0 +1,97 @@
+id: helios
+pantheon: greco-roman
+entity_type: 泰坦
+name: 赫利俄斯
+name_original: "Helios"
+aliases: [海利欧斯, 赫利奥斯, 许佩里翁之子]
+counterpart:
+  name: 索尔
+  name_original: Sol
+  note: 罗马人沿用同一轮太阳，只把名字换成索尔
+summary: 许佩里翁与忒亚之子，驾日车行天的泰坦。荷马与赫西俄德笔下的太阳就是他，不是阿波罗——他看得见一切，也把看见的都说出来。
+role:
+  title: "天上赶车的那一位"
+  brief: "每天从俄刻阿诺斯升起，驾车走过天顶，日落时沉回水里。神与人都怕在人后做亏心事，因为他是「看见一切、听见一切」的那一个。"
+notice:
+  title: "他不是阿波罗"
+  text: "荷马与赫西俄德笔下，太阳是赫利俄斯，阿波罗管的是预言、音乐、医术与远射，两人从不相混。把阿波罗当太阳神，是希腊化以后才兴起的说法，罗马诗人尤其爱这么用；读原典时须分清。阿波罗页另有说明。"
+identity:
+  lineage:
+    - { id: titan, note: 许佩里翁与忒亚之子，塞勒涅与厄俄斯的兄弟 }
+  camp:
+    - { id: neutral, note: 提坦之战中没有与宙斯为敌，战后仍掌日车 }
+  realm:
+    - { id: sky, note: 日车从东到西的那条路 }
+narrative:
+  - text: 忒亚与许佩里翁生下赫利俄斯、塞勒涅与厄俄斯：日、月、晨三支都出在这一房。神谱说他「不倦」，日日驾车照临大地，夜里沉回俄刻阿诺斯的水中，第二天再从东边起来。
+    refs: [theogony]
+    at: { theogony: "371–374" }
+  - text: 荷马颂歌第三十一篇唱他驾着马行天，光落在大地与海面上，凡人与不死者都靠它过活。后世造他的像，多半是四马战车、日轮在后——那是后来才定下来的样子，颂歌里只说马，没有说几匹。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "31" }
+  - text: 荷马让他做誓言的见证人。《伊利亚特》第三卷，阿加曼农与特洛伊人立誓，开口先叫「宙斯、赫利俄斯，以及看见一切、听见一切的神」。凡人在暗处做的事，他看得见；众神要查一桩说不清的案子，也来问他。
+    refs: [iliad]
+    at: { iliad: "3" }
+  - text: 波瑟芬妮被劫走后，狄蜜特找了九天，谁都不肯说。是赫利俄斯把真相说破的：他看见黑帝斯把人带走，也知道那是宙斯许的。狄蜜特听完，从此离开奥林帕斯，不再看众神的席面。
+    refs: [homeric-hymns]
+    at: { homeric-hymns: "2" }
+  - text: 《奥德赛》第八卷里，阿芙罗黛蒂与阿瑞斯私会，也是他看见的。他把这事告诉了赫费斯托斯，铁匠神才造出那张看不见的网，把两人罩在床上，再叫众神来瞧。
+    refs: [odyssey]
+    at: { odyssey: "8" }
+  - text: 他的牛群养在特里那基亚岛上，牛与羊各七群，每群五十头，从不生育，数目始终不变。奥德修斯的同伴饿极了，宰了牛；他告到宙斯那里，宙斯劈了船，只留奥德修斯一人。谁动了太阳的牛，海上的风浪就不肯饶他。
+    refs: [odyssey]
+    at: { odyssey: "12" }
+  - text: 俄刻阿诺斯之女珀耳塞为他生下喀耳刻与埃厄忒斯；埃厄忒斯娶伊底亚，生下美狄亚。喀耳刻又为奥德修斯生下阿格里俄斯、拉丁诺斯与忒勒戈诺斯。科尔基斯的王族与埃埃亚岛的女神，都从他这一支出。
+    refs: [theogony]
+    at: { theogony: "956–962、1011–1016" }
+variants:
+  - claim: 奥维德写他有一个儿子法厄同，非要替父亲驾一天日车，马脱了缰，宙斯用雷霆把他打落。荷马与赫西俄德里都没有这个故事，是罗马诗人铺开来的。
+    refs: [metamorphoses]
+    at: { metamorphoses: "2" }
+  - claim: 荷马常把「许佩里翁」当作他的别号连称（Helios Hyperion）；但在神谱的谱系里，许佩里翁是他的父亲。同一个名字，在两套说法里站的位置不同。
+    refs: [theogony, odyssey]
+    at: { theogony: "371–374", odyssey: "12" }
+relations:
+  - { target: circe, kind: 亲缘, detail: 父女，母为珀耳塞, refs: [theogony] }
+  - { target: odysseus, kind: 敌对, detail: 其同伴宰食特里那基亚的牛群，他告到宙斯处，船毁人亡, refs: [odyssey] }
+  - { target: zeus, kind: 从属, detail: 牛群被宰后向他告状，由他降罚, refs: [odyssey] }
+kinship:
+  - relation: 父
+    name: 许佩里翁
+    name_original: "Hyperion"
+    note: 泰坦，与忒亚生下日、月、晨三支；荷马又常用这个名字称呼赫利俄斯本人。
+    refs: [theogony]
+  - relation: 母
+    name: 忒亚
+    name_original: "Theia"
+    note: 颂歌里又称欧律法厄萨，与许佩里翁同房生下日月晨。
+    refs: [theogony]
+  - relation: 妹
+    name: 塞勒涅
+    name_original: "Selene"
+    note: 月；同父母所生，与他分掌昼夜。
+    refs: [theogony]
+  - relation: 妹
+    name: 厄俄斯
+    name_original: "Eos"
+    note: 晨；每晨从水上起来，与他前后脚行天。
+    refs: [theogony]
+  - relation: 女
+    name: 喀耳刻
+    name_original: "Circe"
+    note: 与珀耳塞所生，住埃埃亚岛。
+    target: circe
+    refs: [theogony]
+  - relation: 子
+    name: 埃厄忒斯
+    name_original: "Aeetes"
+    note: 科尔基斯王，美狄亚之父。
+    refs: [theogony]
+  - relation: 女
+    name: 帕西淮
+    name_original: "Pasiphae"
+    note: 米诺斯之妻，弥诺陶洛斯之母。
+    refs: [library]
+legacy:
+  - 太阳在西文里的名字多从他来：希腊语 ἥλιος。一八六八年日食光谱里认出的一种新元素，就取名 helium，词根正是这个词——他至今还挂在化学元素表上。
+  - 「太阳神阿波罗」是希腊化以后的等式，不是荷马与赫西俄德的看法。文艺复兴以后画里的日轮与金车，多半沿着这一层混同传下来。

@@ -69,7 +69,7 @@ relations:
   - { target: hephaestus, kind: 亲缘, detail: 父子一说；另有赫拉独生之说, refs: [library, iliad] }
   - { target: aphrodite, kind: 亲缘, detail: 父女一说；另一说其生于海沫，无父母, refs: [iliad, theogony] }
   - { target: dodekatheon, kind: 从属, detail: 十二主神之首，山上议事的裁决者, refs: [iliad] }
-  - { target: odysseus, kind: 敌对, detail: 因其同伴宰食海利欧斯之牛，罚其不得归乡, refs: [odyssey] }
+  - { target: odysseus, kind: 敌对, detail: 因其同伴宰食赫利俄斯之牛，罚其不得归乡, refs: [odyssey] }
 kinship:
   - relation: 父
     name: 克洛诺斯

@@ -49,7 +49,7 @@ relations:
   - { target: poseidon, kind: 敌对, detail: 其子波利菲莫斯被刺瞎，海神罚其十年不得归, refs: [odyssey] }
   - { target: athena, kind: 从属, detail: 受其庇护，漂泊与归乡中屡加照看, refs: [odyssey] }
   - { target: hermes, kind: 从属, detail: 受宙斯之命传令，并授其破解咒术的草, refs: [odyssey] }
-  - { target: zeus, kind: 敌对, detail: 因其同伴宰食海利欧斯之牛，罚其不得归乡, refs: [odyssey] }
+  - { target: zeus, kind: 敌对, detail: 因其同伴宰食赫利俄斯之牛，罚其不得归乡, refs: [odyssey] }
 kinship:
   - relation: 父
     name: 拉厄耳忒斯
